@@ -13,3 +13,9 @@
 * 大PR只有大 Feature 才可以
 * 开工前先提 PR
 
+
+## Changlog
+* 自动生成工具 https://github.com/github-changelog-generator/github-changelog-generator
+* PaddleSpeech/PaddleAudio 下 CHANGELOG.md 
+* 按 Feature 添加，样例如下。需要清晰支持什么时间，加了什么功能，以便后续复盘使用。
+  `日期-【新增】Conformer ASR model`
