@@ -12,6 +12,8 @@
 * 小步快跑
 * 大PR只有大 Feature 才可以
 * 开工前先提 PR
+* 每次PR需要填上：Project/Milestone 信息
+* 如有关联的issue: `Fix #333`
 
 
 ## Changlog
