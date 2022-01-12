@@ -8,7 +8,7 @@
   format code: python precommit; c++ clang-format google style.  
 * 可维护性  
 
-## Project
+## Projects
 * 先将 plan 在 project中发布
 * 开工前发布 issue
 * 遗留项加入 project 的 plan
