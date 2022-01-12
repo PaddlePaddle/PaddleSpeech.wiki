@@ -15,11 +15,11 @@
 * 每次PR需要填上：Project/Milestone 信息
 * 如有关联的issue: `Fix #333`
 
-## Reference
-* [ci/code style check]https://github.com/PaddlePaddle/PaddleSpeech/discussions/1326
-
 ## Changlog
 * 自动生成工具 https://github.com/github-changelog-generator/github-changelog-generator
 * PaddleSpeech/PaddleAudio 下 CHANGELOG.md 
 * 按 Feature 添加，样例如下。需要清晰支持什么时间，加了什么功能，以便后续复盘使用。
   `日期-【新增】Conformer ASR model`
+
+## Reference
+* [ci/code style check]https://github.com/PaddlePaddle/PaddleSpeech/discussions/1326
