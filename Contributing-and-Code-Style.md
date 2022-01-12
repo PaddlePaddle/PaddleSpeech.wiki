@@ -5,7 +5,7 @@
   第一原则  
 * 风格统一  
   C++ 与 Kaldi 风格一致  
-  format code     
+  code style     
     1. python: precommit 
     1. c++: clang-format， google style    
 * 可维护性  
