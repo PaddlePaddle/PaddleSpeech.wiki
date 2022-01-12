@@ -15,6 +15,8 @@
 * 每次PR需要填上：Project/Milestone 信息
 * 如有关联的issue: `Fix #333`
 
+## Reference
+* [ci/code style check]https://github.com/PaddlePaddle/PaddleSpeech/discussions/1326
 
 ## Changlog
 * 自动生成工具 https://github.com/github-changelog-generator/github-changelog-generator
