@@ -8,10 +8,17 @@
   format code: python precommit; c++ clang-format google style.  
 * 可维护性  
 
+## Project
+* 先将 plan 在 project中发布
+* 开工前发布 issue
+* 遗留项加入 project 的 plan
+* 工作开始于此，结束于此
+
+
 ## PR
 * 小步快跑
 * 大PR只有大 Feature 才可以
-* 开工前先提 PR
+* 开工前先提 PR 便于协作和 review
 * 每次PR需要填上：Project/Milestone 信息  
 * 如有关联的issue: `Fix #333`  
 
