@@ -2,10 +2,12 @@
 
 ## HightLight  
 * 可读性    
-  最重要。变量缩写要通用。    
+  第一原则  
 * 风格统一  
   C++ 与 Kaldi 风格一致  
-  format code: python precommit; c++ clang-format google style.  
+  format code     
+    1. python: precommit 
+    1. c++: clang-format， google style    
 * 可维护性  
 
 ## Projects
@@ -16,9 +18,9 @@
 
 
 ## PR
-* 小步快跑
-* 大PR只有大 Feature 才可以
-* 开工前先提 PR 便于协作和 review
+* 小步快跑  
+* 大PR只有大 Feature 才可以  
+* 开工前先提 PR 便于协作和 review  
 * 每次PR需要填上：Project/Milestone 信息  
 * 如有关联的issue: `Fix #333`  
 
