@@ -22,4 +22,4 @@
   `日期-【新增】Conformer ASR model`
 
 ## Reference
-* [ci/code style check]https://github.com/PaddlePaddle/PaddleSpeech/discussions/1326
+* [ci/code style check](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1326)
