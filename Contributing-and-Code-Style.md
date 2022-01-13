@@ -11,7 +11,7 @@
 * 可维护性  
 
 ## Projects
-* 先将 plan 在 project中发布，plan统一风格
+* 先将 plan 在 project中发布，plan 统一风格
 * 开工前发布 issue
 * 遗留项加入 project 的 plan
 * 工作开始于此，结束于此
