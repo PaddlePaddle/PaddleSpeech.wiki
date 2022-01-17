@@ -8,6 +8,8 @@
   Code Style     
     1. python: precommit run -a 
     1. c++: clang-format， google style    
+  docstring:
+    使用 Python Docstring Generator 插件，默认用 Google (default)
 * 可维护性  
 
 ## Projects
@@ -24,6 +26,7 @@
 * 每次PR需要填上：Project/Milestone 信息  
 * 如有关联的issue: `Fix #333`  
 * 提交 PR 前请 pre-commit or clang-format
+
 
 ## Changlog
 * PaddleSpeech/PaddleAudio 下 CHANGELOG.md   
