@@ -9,7 +9,7 @@
     1. python: precommit run -a 
     1. c++: clang-format， google style    
   docstring:
-    使用 Python Docstring Generator 插件，默认用 Google (default)
+    使用 Python Docstring Generator 插件，默认用 Google (default)    
     风格转换工具：https://github.com/dadadel/pyment/
 * 可维护性  
 
