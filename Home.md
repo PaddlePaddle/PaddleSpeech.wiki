@@ -5,7 +5,7 @@ Welcome to the PaddleSpeech wiki!
 * [Contributing and Code Style](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Contributing-and-Code-Style)
 
 # Architecture
-## High Architecture of Repo
+## High Architecture
 - dataset
 - examples
 - demos
