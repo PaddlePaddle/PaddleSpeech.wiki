@@ -6,7 +6,7 @@ Welcome to the PaddleSpeech wiki!
 
 # Architecture
 ## High Architecture
-- dataset
+- dataset  
 Download dataset and generate meta info in json line format.
 - examples
 - demos
