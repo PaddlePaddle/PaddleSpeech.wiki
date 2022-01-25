@@ -1,9 +1,8 @@
 [toc]
-# PaddleSpeech Serving服务架构详细设计
+# PaddleSpeech Server 服务架构设计
 
 ## 1. 概括
 PaddleSpeech Serving是基于python + fastapi 的语音算法模型的C/S类型后端服务，旨在统一paddle speech下的各语音算子来对外提供后端服务。提供简单易懂的服务架构体系，实现高可用、高性能、高可靠的服务，方便使用者快速部署相关的算法能力引擎。
-
 
 
 ## 2.  架构
