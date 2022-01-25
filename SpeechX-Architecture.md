@@ -35,7 +35,7 @@ speechx/
 * gflag，glog，gtest：openfst 使用的是 gflag/glog，替换KALDI_WARN等。
 * utils: absl-cpp
 * config：使用 kaldi config
-* GRPC才考虑Protobuff
+* protobuf: grpc用
 * tcmalloc
 * mempool
 * threadpool: https://github.com/progschj/ThreadPool 
