@@ -5,9 +5,22 @@ Welcome to the PaddleSpeech wiki!
 * [Contributing and Code Style](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Contributing-and-Code-Style)
 
 # Architecture
+## High Architecture of Repo
+- dataset
+- examples
+- demos
+- docs
+- tests
+- tools
+- utils
 
+## PaddleAudio
 * [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
+
+## PaddleSpeech
 * [PaddleSpeech Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
 * [PaddleSpeech CLI Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Architecture)
 * [PaddleSpeech Server Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Architecture)
+
+## SpeechX - Unified High Performance Speech Deployment toolkit
 * [SpeechX Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Architecture)
