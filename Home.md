@@ -24,3 +24,4 @@ Welcome to the PaddleSpeech wiki!
 
 ## SpeechX - Unified High Performance Speech Deployment toolkit
 * [SpeechX Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Architecture)
+* [SpeechX Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Benchmark)
