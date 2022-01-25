@@ -20,7 +20,7 @@
 * 工作开始于此，结束于此
 
 
-## PR
+## PR 要点
 * 小步快跑  
 * 大PR只有大 Feature 才可以  
 * 开工前先提 PR 便于协作和 review  
@@ -28,6 +28,11 @@
 * 如有关联的issue: `Fix #333`  
 * 提交 PR 前请 pre-commit or clang-format
 
+## PR提交的步骤:
+1. 在 repo 的 Projects 中选择需要修改的 project，如PaddleSpeech。
+2. 进入 paddlespeech，可以看到 The plan(Todo list)。在左下角处添加Todo内容（写好题目后回车即可）。添加好以后，注意补全 Assignees, Status 和 milestone 信息。milestone 添加的时候可以转变为 issue，在 repo 的 issues 中会自动建立这个 Todo。
+3. 提交 PR，注意在提交的信息中（不是标题）添加"Fix #xxx" (xxx表示 issue 代码)。
+4. Close issue，并且在 Todo list 中把对应 Todo 的状态改为 Done。
 
 ## Changlog
 * PaddleSpeech/PaddleAudio 下 CHANGELOG.md   
