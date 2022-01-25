@@ -21,6 +21,7 @@ Welcome to the PaddleSpeech wiki!
 * [PaddleSpeech Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
 * [PaddleSpeech CLI Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Architecture)
 * [PaddleSpeech Server Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Architecture)
+* [PaddleSpeech Server RESTful API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-RESTful-API)
 
 ## SpeechX - Unified High Performance Speech Deployment toolkit
 * [SpeechX Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Architecture)
