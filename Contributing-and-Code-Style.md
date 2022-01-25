@@ -30,7 +30,7 @@
 
 ## PR提交的步骤:
 1. 在 repo 的 [Projects](https://github.com/PaddlePaddle/PaddleSpeech/projects?type=beta) 中选择需要修改的 project，如PaddleSpeech。
-2. 进入 PaddleSpeech 这个project，可以看到 [The plan](https://github.com/orgs/PaddlePaddle/projects/3/views/1)(Todo list)。在左下角处添加Todo内容（写好题目后回车即可）。添加好以后，注意补全 Assignees, Status 和 milestone 信息。milestone 添加的时候可以转变为 issue，在 repo 的 [issues](https://github.com/PaddlePaddle/PaddleSpeech/issues) 中会自动建立这个 Todo。
+2. 进入 PaddleSpeech 这个project，可以看到 [The Plan](https://github.com/orgs/PaddlePaddle/projects/3/views/1)(Todo list)。在左下角处添加Todo内容（写好题目后回车即可）。添加好以后，注意补全 Assignees, Status 和 milestone 信息。milestone 添加的时候可以转变为 issue，在 repo 的 [Issues](https://github.com/PaddlePaddle/PaddleSpeech/issues) 中会自动建立这个 Todo。
 3. 提交 PR，注意在提交的信息中（不是标题）添加"Fix #xxx" (xxx表示 issue 代码)。
 4. Close issue，并且在 Todo list 中把对应 Todo 的状态改为 Done。
 
