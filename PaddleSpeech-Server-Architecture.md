@@ -1,4 +1,4 @@
-[toc]
+
 # PaddleSpeech Server 服务架构设计
 
 ## 1. 概括
