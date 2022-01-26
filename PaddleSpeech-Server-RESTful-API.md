@@ -151,10 +151,9 @@
 |---|---|---|---|
 |lang | 是 | string | 待合成文本语言（zh or en） |
 |sample_rate | 是 | int | 合成音频的采样率 |
-|spk_id| 否 | int | 发音人id，未使用到 |
-|spk_id| 否 | int | 发音人id |
-|speed | 否 | float | 合成音频的语速，值范围：[0，3] |
-|volume | 否 | float | 合成音频的音量，值范围：[0，3] |
+|spk_id| 是 | int | 发音人id |
+|speed | 是 | float | 合成音频的语速，值范围：[0，3] |
+|volume | 是 | float | 合成音频的音量，值范围：[0，3] |
 |save_path| 是 | string | 保存的合成音频路径 |
 |audio | 是 | string | 合成音频的base64 |
 
