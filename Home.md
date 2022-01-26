@@ -5,7 +5,7 @@ Welcome to the PaddleSpeech wiki!
 * [Contributing and Code Style](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Contributing-and-Code-Style)
 
 # Architecture
-## High Architecture
+## High Layout
 - dataset  
 Download dataset and generate meta info in json line format.
 - examples
