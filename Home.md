@@ -6,6 +6,7 @@
 
 # Architecture
 ## Layout of Source File
+![](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/paddlespeech_high_layout.jpg)
 - dataset    
 download dataset and generate meta info in jsonline format.  
 - examples  
