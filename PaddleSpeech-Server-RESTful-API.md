@@ -52,7 +52,8 @@
 
 ### 2.2 语音识别
 - url:`POST /paddlespeech/asr`
-- 请求body参数
+- 请求body参数  
+
 |字段 | 必选 | 类型 | 说明 |  
 |---|---|---|---|  
 |audio | 是 | string | 将音频文件进行 base64编码后得到的 string |  
