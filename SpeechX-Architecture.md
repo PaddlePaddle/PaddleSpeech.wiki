@@ -1,6 +1,6 @@
-# Directory Tree
+# Layout of Source File
 
-The directory structure is as follows：
+The layout structure is as follows：
 
 ```
 speechx/
