@@ -1,5 +1,6 @@
 # Layout of Source File
 
+Full directory structure as follows:
 ```
 paddlespeech
 ├── cli
@@ -101,4 +102,16 @@ paddlespeech
     └── models
 
 97 directories
+```
+
+# Speech Task and Toolbox
+
+```
+paddlespeech
+├── cli (CLI toolbox for multi speech task)
+├── cls (audio classfication/detection, emotion/gender/age recognition and so on)
+├── s2t (speech to text task, e.g ASR, ST)
+├── t2s (text to speech, e.g TTS, Voice Cloning, Voice Conversion, Music, Sing Voice Synthesis)
+├── text (speech related text task, e.g. punctuation restoration, text corrector, model based text front-end)
+└── vector (speech task which need extracting vector feature, e.g Speaker Verification/Identification, Language Identification, Speaker Dirazation)
 ```
