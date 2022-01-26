@@ -60,7 +60,7 @@
 |audio_format | 是 | string | 合成音频文件格式，可选：pcm、wav，默认值：wav |  
 |sample_rate | 是 | int | 音频的采样率，值选择 [8000, 16000]，默认与模型采样率一致 |  
 |lang | 是 | string | 语种 zh_cn：中文; zh_tw: 台湾普通话； en_us：英文 |  
-|ptt | 否 | bool | 是否开启标点符号添加 true：开启 false：关闭（默认值）|  
+|punc | 否 | bool | 是否开启标点符号添加 true：开启 false：关闭（默认值）|  
 
 
 
@@ -71,7 +71,7 @@
     "audio_format": "wav",
     "sample_rate": 16000,
     "lang": "zh_cn",
-    "ptt": 0
+    "punc": 0
 }
 ``` 
 
