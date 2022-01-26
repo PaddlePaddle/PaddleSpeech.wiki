@@ -17,6 +17,7 @@ Download dataset and generate meta info in json line format.
 
 ## PaddleAudio
 * [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
+* [PaddleAudio Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Benchmark)
 
 ## PaddleSpeech
 * [PaddleSpeech Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
