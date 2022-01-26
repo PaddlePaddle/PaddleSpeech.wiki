@@ -65,11 +65,11 @@
 - 请求示例
 ```
 {
-	"audio": "exSI6ICJlbiIsCgkgICAgInBvc2l0aW9uIjogImZhbHNlIgoJf...",
-	"audio_format": "wav",
-	"sample_rate": 16000,
-	"lang": "zh_cn",
-	"ptt": 0
+    "audio": "exSI6ICJlbiIsCgkgICAgInBvc2l0aW9uIjogImZhbHNlIgoJf...",
+    "audio_format": "wav",
+    "sample_rate": 16000,
+    "lang": "zh_cn",
+    "ptt": 0
 }
 ``` 
 
@@ -131,13 +131,13 @@
 - 请求示例
 ```
 {
-	"text": "你好，欢迎使用百度飞桨深度学习框架！",
-	"spk_id": 0,
-	"speed": 1.0,
-	"volume": 1.0,
-	"sample_rate": 0,
-	"save_path": "./tts.wav",
-	"audio_format": "wav"	
+    "text": "你好，欢迎使用百度飞桨深度学习框架！",
+    "spk_id": 0,
+    "speed": 1.0,
+    "volume": 1.0,
+    "sample_rate": 0,
+    "save_path": "./tts.wav",
+    "audio_format": "wav"	
 }
 ``` 
 
@@ -186,7 +186,7 @@ TODO
 说明：数字 1 开头表示ASR服务错误；数字 2 开头表示TTS服务错误；数字 9 开头表示通用服务错误
 **待更新**
 |code | 类型类型 | 说明 | 
-|---|---|---|---|
+|---|---|---|
 |0 | int | 服务正常 |
 |1001 | int | 音频格式有问题 |
 |9001 | int | 请求参数设置不正确 |
