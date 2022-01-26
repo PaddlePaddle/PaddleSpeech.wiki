@@ -6,14 +6,20 @@ Welcome to the PaddleSpeech wiki!
 
 # Architecture
 ## High Layout
-- dataset  
-Download dataset and generate meta info in json line format.
-- examples
-- demos
-- docs
-- tests
-- tools
-- utils
+- dataset    
+Download dataset and generate meta info in jsonline format.  
+- examples  
+Recipe for reproduce experiment.  
+- demos  
+Specific application for industry and/or demo for how to apply features of model.  
+- docs  
+Docs, topic and tutorials of speech task.  
+- tests  
+Unit test  
+- tools  
+Dependents tools and download script.
+- utils   
+script bins used by `examples`.  
 
 ## PaddleAudio
 * [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
