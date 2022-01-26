@@ -15,7 +15,7 @@ Specific application for industry and/or demo for how to apply features of model
 - docs  
 Docs, topic and tutorials of speech task.  
 - tests  
-Unit test  
+Unit test, benchmark.
 - tools  
 Dependent toolkits and download scripts.
 - utils   
