@@ -5,8 +5,13 @@
 * [Contributing and Code Style](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Contributing-and-Code-Style)
 
 # Architecture
+
 ## Layout of Source File
-![](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/paddlespeech_high_layout.jpg)
+
+<p align="center">
+<img src="https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/paddlespeech_high_layout.jpg" alt="ppspeech_layout" />
+</p>
+
 - dataset    
 download dataset and generate meta info in jsonline format.  
 - examples  
@@ -27,6 +32,7 @@ please see [here](#paddleaudio).
 please see [here](#paddlespeech).
 - speechx  
 please see [here](#speechx).
+
 
 ## PaddleAudio
 * [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
