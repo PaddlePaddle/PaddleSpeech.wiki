@@ -10,12 +10,12 @@
 
 正常情况下都会返回`HTTP 200`状态码，结果同样是`application/json`格式。
 
-|字段 | 必选 | 类型 | 说明 | 
-|---|---|---|---|
-|success | 是 | bool | 表示请求成功与否 |
-|code | 是 | int | 错误码。success=true 的时候，code 必然为 0。success=false 的时候，code 为具体的错误码。 |
-|message | 是 | json | 用来描述错误信息 |
-|requestId | 是 | string | 一次请求的唯一标识，作trace用 |
+|字段 | 必选 | 类型 | 说明 |  
+|---|---|---|---|  
+|success | 是 | bool | 表示请求成功与否 |  
+|code | 是 | int | 错误码。success=true 的时候，code 必然为 0。success=false 的时候，code 为具体的错误码。 |  
+|message | 是 | json | 用来描述错误信息 |  
+|requestId | 是 | string | 一次请求的唯一标识，作trace用 |  
 |result | 是 | json | 具体的返回内容，在每个接口会详细阐述 |
 
 ```json
@@ -53,13 +53,13 @@
 ### 2.2 语音识别
 - url:`POST /paddlespeech/asr`
 - 请求body参数
-|字段 | 必选 | 类型 | 说明 | 
-|---|---|---|---|
-|audio | 是 | string | 将音频文件进行 base64编码后得到的 string |
-|audio_format | 是 | string | 合成音频文件格式，可选：pcm、wav，默认值：wav |
-|sample_rate | 是 | int | 音频的采样率，值选择 [8000, 16000]，默认与模型采样率一致 |
-|lang | 是 | string | 语种 zh_cn：中文; zh_tw: 台湾普通话； en_us：英文 |
-|ptt | 否 | bool | 是否开启标点符号添加 true：开启 false：关闭（默认值）|
+|字段 | 必选 | 类型 | 说明 |  
+|---|---|---|---|  
+|audio | 是 | string | 将音频文件进行 base64编码后得到的 string |  
+|audio_format | 是 | string | 合成音频文件格式，可选：pcm、wav，默认值：wav |  
+|sample_rate | 是 | int | 音频的采样率，值选择 [8000, 16000]，默认与模型采样率一致 |  
+|lang | 是 | string | 语种 zh_cn：中文; zh_tw: 台湾普通话； en_us：英文 |  
+|ptt | 否 | bool | 是否开启标点符号添加 true：开启 false：关闭（默认值）|  
 
 
 
