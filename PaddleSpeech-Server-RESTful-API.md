@@ -1,4 +1,4 @@
-[toc]
+
 # PaddleSpeech服务接口定义
 
 ## 1. 服务使用说明
