@@ -19,7 +19,7 @@ Unit test, benchmark.
 - tools  
 Dependent toolkits and download scripts, install makefile.
 - utils   
-script bins used by `examples`.  
+Script and/or bins used by `examples`.  
 
 ## PaddleAudio
 * [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
