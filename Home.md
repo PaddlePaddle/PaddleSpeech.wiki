@@ -17,7 +17,7 @@ Docs, topic and tutorials of speech task.
 - tests  
 Unit test, benchmark.
 - tools  
-Dependent toolkits and download scripts.
+Dependent toolkits and download scripts, install makefile.
 - utils   
 script bins used by `examples`.  
 
