@@ -23,7 +23,8 @@ Download dataset and generate meta info in json line format.
 * [PaddleSpeech CLI Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Architecture)
 * [PaddleSpeech Server Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Architecture)
 * [PaddleSpeech Server RESTful API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-RESTful-API)
+* [PaddleSpeech Server RESTful Performance](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Performance)
 
 ## SpeechX - Unified High Performance Speech Deployment toolkit
 * [SpeechX Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Architecture)
-* [SpeechX Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Benchmark)
+* [SpeechX Performance](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Performance)
