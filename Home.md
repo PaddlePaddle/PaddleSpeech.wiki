@@ -1,5 +1,5 @@
 Welcome to the PaddleSpeech wiki!
-[](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/PaddleSpeech_logo.png)
+![](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/PaddleSpeech_logo.png)
 
 # Contributing
 
