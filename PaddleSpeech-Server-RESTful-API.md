@@ -37,14 +37,14 @@
 
 ```
 {
-	"success": true,
+    "success": true,
     "code": 0,
-	"message": {"global": "success" },
-	"result": {
-	    "description"："",
-	    "input": <wavfile>,
-		"output": <results>
-	}
+    "message": {"global": "success" },
+    "result": {
+	"description"："",
+	"input": <wavfile>,
+        "output": <results>
+    }
 }
 ```
 
@@ -83,12 +83,12 @@
 - 返回示例
 ```
 {
-	"success": true,
+    "success": true,
     "code": 0,
-	"message": {"description": "success" }
-	"result": {
-		"transcription": "你好，飞桨"
-	}
+    "message": {"description": "success" }
+    "result": {
+	"transcription": "你好，飞桨"
+    }
 }
 ```
 
@@ -104,14 +104,14 @@
 
 ```
 {
-	"success": true,
+    "success": true,
     "code": 0,
-	"message": {"global": "success" },
-	"result": {
-	    "description"："",
-	    "input": <sentence to be synthesized>,
-		"output": <wavfile>
-	}
+    "message": {"global": "success" },
+    "result": {
+        "description"："",
+        "input": <sentence to be synthesized>,
+	"output": <wavfile>
+    }
 }
 ```
 
@@ -159,18 +159,18 @@
 - 返回示例
 ```
 {
-	"success": true,
+    "success": true,
     "code": 0,
-	"message": {"global": "success" }
-	"result": {
-		"lang": "zh",
-		"spk_id": 0,
-		"speed": 1.0,
-	    "volume": 1.0,
-	    "sample_rate": 24000,
-		"save_path": "./tts.wav",
-		"audio": "LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4..."
-	}
+    "message": {"global": "success" }
+    "result": {
+	"lang": "zh",
+	"spk_id": 0,
+	"speed": 1.0,
+	"volume": 1.0,
+	"sample_rate": 24000,
+	"save_path": "./tts.wav",
+	"audio": "LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4..."
+    }
 }
 ```
 
