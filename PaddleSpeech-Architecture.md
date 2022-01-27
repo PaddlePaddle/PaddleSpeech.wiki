@@ -1,4 +1,14 @@
-# Layout of Source File
+# Design Philosophy  
+For rapidly iteration of speech model and simplify model development and maintain, overly unified architecture is not appropriate, so we organize code as model first.  
+
+For common module,  such as audio and text feature transformation and augmentation, we implement as library. We want implement model training/validation process as compose of these fundamental modules.  
+
+For each speech task, we have an exp and models directory. Under such, we create an directory named by model name. So we can do specific process for model, e.g. more fine data and/or feature processing, complicate training and/or evaluation loop.  
+
+We implement some recipe for conventional speech task, which on common dataset with performance reported, user can apply these template to private data or implement new model follow your own opinion. The philosophy make it easy to use, development and extension，which will accelerating industrial and/or academic iteration.  
+
+
+# Layout of Source File  
 
 Full directory structure as follows:
 ```
@@ -123,6 +133,8 @@ paddlespeech
 ```
 
 # Exps and Models
+`exps` contains bins for model, `models` contains implementation and specific process.
+Each speech task has these directories.
 ```
 ├── t2s
 │   ├── exps
