@@ -22,11 +22,11 @@ PaddleSpeech Serving是基于python + fastapi 的语音算法模型的C/S类型�
 
 ### 2.2 总体结构设计
 
-
+![](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/PaddleSpeech_Server_architecture_diagram.png)
 
 
 ### 2.3  类图设计
 
-
+![](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/PaddleSpeech_Server_class_diagram.png)
 
 
