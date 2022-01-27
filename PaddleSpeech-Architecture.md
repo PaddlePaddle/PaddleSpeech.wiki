@@ -271,6 +271,3 @@ paddlespeech/s2t/exps/
 
 12 directories, 40 files
 ```
-
-# Examples and Demos
-`examples` is recipe to reproduce experiment, `demos` for application of speech tech.
