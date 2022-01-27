@@ -121,3 +121,71 @@ paddlespeech
 ├── cli (CLI toolbox for multi speech task)
 └── server (Server/Client for speech task)
 ```
+
+# Exps and Models
+```
+├── t2s
+│   ├── exps
+│   │   ├── fastspeech2
+│   │   ├── gan_vocoder
+│   │   │   ├── hifigan
+│   │   │   ├── multi_band_melgan
+│   │   │   ├── parallelwave_gan
+│   │   │   └── style_melgan
+│   │   ├── new_tacotron2
+│   │   ├── speedyspeech
+│   │   ├── tacotron2
+│   │   ├── transformer_tts
+│   │   ├── voice_cloning
+│   │   │   └── tacotron2_ge2e
+│   │   └── waveflow
+│   ├── models
+│   │   ├── fastspeech2
+│   │   ├── hifigan
+│   │   ├── melgan
+│   │   ├── new_tacotron2
+│   │   ├── parallel_wavegan
+│   │   ├── speedyspeech
+│   │   └── transformer_tts
+```
+
+All model implementation and updater core process are put in `models`, like bellow:
+```
+paddlespeech/t2s/models/
+├── __init__.py
+├── fastspeech2
+│   ├── __init__.py
+│   ├── fastspeech2.py
+│   └── fastspeech2_updater.py
+├── hifigan
+│   ├── __init__.py
+│   ├── hifigan.py
+│   └── hifigan_updater.py
+├── melgan
+│   ├── __init__.py
+│   ├── melgan.py
+│   ├── multi_band_melgan_updater.py
+│   ├── style_melgan.py
+│   └── style_melgan_updater.py
+├── new_tacotron2
+│   ├── __init__.py
+│   ├── tacotron2.py
+│   └── tacotron2_updater.py
+├── parallel_wavegan
+│   ├── __init__.py
+│   ├── parallel_wavegan.py
+│   └── parallel_wavegan_updater.py
+├── speedyspeech
+│   ├── __init__.py
+│   ├── speedyspeech.py
+│   └── speedyspeech_updater.py
+├── tacotron2.py
+├── transformer_tts
+│   ├── __init__.py
+│   ├── transformer_tts.py
+│   └── transformer_tts_updater.py
+└── waveflow.py
+
+7 directories, 26 files
+```
+`fastspeech2.py` is the model implementation, `fastspeech2_updater.py` is for train and valid core process.
