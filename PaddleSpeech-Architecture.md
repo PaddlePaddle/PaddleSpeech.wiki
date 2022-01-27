@@ -189,3 +189,73 @@ paddlespeech/t2s/models/
 7 directories, 26 files
 ```
 `fastspeech2.py` is the model implementation, `fastspeech2_updater.py` is for train and valid core process.
+
+We put train/valid/test and other process in `exps` directory, like bellow:
+```
+paddlespeech/t2s/exps/
+├── __init__.py
+├── fastspeech2
+│   ├── __init__.py
+│   ├── gen_gta_mel.py
+│   ├── normalize.py
+│   ├── preprocess.py
+│   ├── train.py
+│   └── voice_cloning.py
+```
+```
+paddlespeech/s2t/exps/
+├── __init__.py
+├── deepspeech2
+│   ├── __init__.py
+│   ├── bin
+│   │   ├── __init__.py
+│   │   ├── deploy
+│   │   │   ├── __init__.py
+│   │   │   ├── client.py
+│   │   │   ├── record.py
+│   │   │   ├── runtime.py
+│   │   │   ├── send.py
+│   │   │   └── server.py
+│   │   ├── export.py
+│   │   ├── test.py
+│   │   ├── test_export.py
+│   │   ├── test_wav.py
+│   │   └── train.py
+│   └── model.py
+├── lm
+│   └── transformer
+│       ├── __init__.py
+│       ├── bin
+│       │   ├── __init__.py
+│       │   └── cacu_perplexity.py
+│       └── lm_cacu_perplexity.py
+├── u2
+│   ├── __init__.py
+│   ├── bin
+│   │   ├── __init__.py
+│   │   ├── alignment.py
+│   │   ├── export.py
+│   │   ├── test.py
+│   │   ├── test_wav.py
+│   │   └── train.py
+│   ├── model.py
+│   └── trainer.py
+├── u2_kaldi
+│   ├── __init__.py
+│   ├── bin
+│   │   ├── __init__.py
+│   │   ├── recog.py
+│   │   ├── test.py
+│   │   └── train.py
+│   └── model.py
+└── u2_st
+    ├── __init__.py
+    ├── bin
+    │   ├── __init__.py
+    │   ├── export.py
+    │   ├── test.py
+    │   └── train.py
+    └── model.py
+
+12 directories, 40 files
+```
