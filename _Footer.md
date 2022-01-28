@@ -1,1 +1,1 @@
-![](https://paddlespeech.bj.bcebos.com/cli/PaddleSpeech%20CLI.png)
+![](https://paddlespeech.bj.bcebos.com/cli/PaddleSpeech%20CLI.jpg)
