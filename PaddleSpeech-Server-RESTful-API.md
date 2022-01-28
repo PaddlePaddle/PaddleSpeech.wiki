@@ -126,11 +126,11 @@
 |---|---|---|---|
 |text | 是 | string | 待合成文本 |
 |spk_id| 否 | int | 发音人id，未使用到，默认：0 |
-|speed | 否 | float | 合成音频的语速，值范围：(0，3]，默认：1.0 |
-|volume | 否 | float | 合成音频的音量，值范围：(0，3]，默认：1.0 |
+|speed | 否 | float | 合成音频的语速，值范围：(0，3]，默认：1.0，windows 平台不支持变语速|
+|volume | 否 | float | 合成音频的音量，值范围：(0，3]，默认：1.0，值过大可能会存在截幅现象 |
 |sample_rate | 否 | int | 合成音频的采样率，只支持下采样，值选择 [0, 8000, 16000]，默认:0，表示与模型采样率一致 |
-|save_path| 否 | string | 通过此参数，可以在合成完成后在本地保存一个音频文件，默认值：None，表示不保存音频|
-|audio_format | 否 | string | 合成音频的文件格式（转base64的音频），可选：pcm、wav，默认值：wav |
+|save_path| 否 | string | 通过此参数，可以在合成完成后在本地保存一个音频文件，默认值：None，表示不保存音频，保存音频格式支持wav和pcm|
+
 
 - 请求示例
 ```
@@ -140,8 +140,7 @@
     "speed": 1.0,
     "volume": 1.0,
     "sample_rate": 0,
-    "save_path": "./tts.wav",
-    "audio_format": "wav"	
+    "save_path": "./tts.wav"
 }
 ``` 
 
