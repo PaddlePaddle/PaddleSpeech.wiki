@@ -1,0 +1,1 @@
+![](https://paddlespeech.bj.bcebos.com/cli/PaddleSpeech%20CLI.png)
