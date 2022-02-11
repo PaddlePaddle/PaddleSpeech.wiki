@@ -51,6 +51,17 @@
 * 按 Feature 添加，样例如下。需要清晰支持什么时间，加了什么功能，以便后续复盘使用。   
   `日期-【新增】Conformer ASR model`
 
+## Code Statistics and Measurement 
+
+### Commit Number
+```
+git log --author='Hui Zhang' --since="2021-01-01" --no-merges | grep -e 'commit [a-zA-Z0-9]*' | wc -l
+```
+
+### Code Line Number
+```
+git log --author="Hui Zhang" --pretty=tformat: --numstat | awk '{ add += $1; subs += $2; loc += $1 - $2 } END { printf "%s ++ %s -- %s total\n", add, subs, loc }' -
+```
 
 ## Reference
 * [CI/python code style check](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1326)
