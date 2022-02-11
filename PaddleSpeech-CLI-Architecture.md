@@ -6,11 +6,14 @@
 3. 模型组合使用完成高阶应用案例。
 
 ## 方案
-PaddleSpeech 新增 CLI 一站式语音工具箱。CLI 统一管理所有语音模型的单条推理，维护预训练模型下载，设计清晰、可维护、可扩展，满足上述需求。
+PaddleSpeech 新增 CLI 一站式语音工具箱。  
+CLI 统一管理所有语音模型的单条推理，维护预训练模型下载，设计清晰、可维护、可扩展，满足上述需求。
 
 ![](https://paddlespeech.bj.bcebos.com/cli/PaddleSpeechCLI.png)
 
 ```
+
+## 语音模型组合案例
 
 from paddlespeech.cli import ASRExecutor
 from paddlespeech.cli import TextExecutor
