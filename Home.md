@@ -1,5 +1,9 @@
 ![PaddleSpeechLogo](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/PaddleSpeech_logo.png)
 
+# FAQ
+
+Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/discussions) and [Issues](https://github.com/PaddlePaddle/PaddleSpeech/issues).
+
 # Contributing
 
 * [Contributing and Code Style](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Contributing-and-Code-Style)
