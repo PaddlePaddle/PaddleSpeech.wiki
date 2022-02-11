@@ -252,22 +252,4 @@ paddlespeech/s2t/exps/
 │   │   └── train.py
 │   ├── model.py
 │   └── trainer.py
-├── u2_kaldi
-│   ├── __init__.py
-│   ├── bin
-│   │   ├── __init__.py
-│   │   ├── recog.py
-│   │   ├── test.py
-│   │   └── train.py
-│   └── model.py
-└── u2_st
-    ├── __init__.py
-    ├── bin
-    │   ├── __init__.py
-    │   ├── export.py
-    │   ├── test.py
-    │   └── train.py
-    └── model.py
-
-12 directories, 40 files
 ```
