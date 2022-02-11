@@ -1,6 +1,10 @@
 
 # Design Philosophy  
 
+<p align="center">
+<img src="https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/paddlespeech_high_layout.jpg" alt="ppspeech_layout" />
+</p>
+
 For rapidly iteration of speech model and simplify model development and maintain, overly unified architecture is not appropriate, so we organize code as model first.  
 
 For common module,  such as audio and text feature transformation and augmentation, we implement as library. We want implement model training/validation process as compose of these fundamental modules.  
