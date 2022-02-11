@@ -2,13 +2,14 @@
 
 ## 背景
 
+- 用户存在使用问题。如 [#1367](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1367)
+
 预训练模型发布需要包含：模型文件、训练配置文件、元数据文件。  
 其中元数据文件包含：cmvn、vocab、spm model、phone_id.map、tone_id.map、spk_id.map等。  
 目前存在如下问题：  
 1）打包时文件多，会遗漏文件，耗费人力且效率低。  
 2）后端推理引擎（CLI、Server、SpeechX）依赖多个文件，且训练配置文件中大部分内容在推理时并不需要。  
 
-- 用户存在使用问题。如 [#1367](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1367)
 
 ## 方案
 
