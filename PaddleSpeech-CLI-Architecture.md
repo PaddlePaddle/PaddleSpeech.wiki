@@ -3,7 +3,7 @@
 ## 需求
 1. 从用户体验角度考虑，需要给每个模型实现单条推理功能。
 2. 语音模型需要全量接入 PaddleHub 中。
-3. 模型组合使用完成高阶应用案例。
+3. 模型组合使用完成高阶应用案例。如 [#1250](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1250)
 
 ## 方案
 PaddleSpeech 新增 CLI 一站式语音工具箱。  
