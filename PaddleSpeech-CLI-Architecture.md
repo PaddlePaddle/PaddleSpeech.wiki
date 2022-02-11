@@ -1,4 +1,4 @@
-# CLI 架构设计
+# 一站式语音工具箱 CLI 设计
 
 ## 需求
 1. 从用户体验角度考虑，需要给每个模型实现单条推理功能。
@@ -11,10 +11,16 @@ CLI 统一管理所有语音模型的单条推理，维护预训练模型下载�
 
 ![](https://paddlespeech.bj.bcebos.com/cli/PaddleSpeechCLI.png)
 
-```
 
 ## 语音模型组合案例
 
+安装 PaddleSpeech 包：
+```
+pip install paddlespeech
+```
+
+ASR+Punc应用示例：
+```
 from paddlespeech.cli import ASRExecutor
 from paddlespeech.cli import TextExecutor
 
