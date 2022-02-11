@@ -8,6 +8,8 @@
 1）打包时文件多，会遗漏文件，耗费人力且效率低。  
 2）后端推理引擎（CLI、Server、SpeechX）依赖多个文件，且训练配置文件中大部分内容在推理时并不需要。  
 
+- 用户存在使用问题。如 [#1367](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1367)
+
 ## 方案
 
 在模型保存时，保存 Saved Model Config 文件。  
