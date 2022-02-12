@@ -11,16 +11,22 @@
 
 ## 方案
 
-输入时通过参数 `--job` 指定 job 文件，加载模型后循环调用 Executor 获取识别结果，技术执行后保存 job.done 文件。  
-job.done 默认不保存，当指定 `--dump-job-result` 时生效。  
+1. 输入时通过参数 `--job` 指定 job 文件，加载模型后循环调用 Executor 获取识别结果.
+2. 技术执行后将结果输出到stdout上。
+3. 当指定 `--job-dump-result` 时，同时保存结果到 job.done 文件中。默认False。  
 
 ### job 输入格式
 
 job 文件输入、输出统一是用 `key value`的 map 格式。
 
-调用失败格式统一，如下：
+出错是默认采用格式一，如下：
 ```
-key "error info"
+key <space>
+```
+
+当指定 `--job-dump-err`时采用格式二，如下：
+```
+key <error info>
 ```
 
 #### ASR
