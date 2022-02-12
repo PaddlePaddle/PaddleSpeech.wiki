@@ -1,4 +1,4 @@
-# PaddleSpeech CLI - Batch Process
+# PaddleSpeech CLI Batch Process
 
 ## 需求
 - 用户反馈 CLI 调用慢。如 [#1423](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1423)
