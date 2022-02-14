@@ -22,7 +22,8 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 
 ### CLI
 * [PaddleSpeech CLI Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Architecture)
-* [PaddleSpeech CLI Batch Process](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI---Batch-Process)
+* [PaddleSpeech CLI Batch Process](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Batch-Process)
+* [PaddleSpeech CLI Model List](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Model-List)
 
 ### Server
 * [PaddleSpeech Server Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Architecture)
