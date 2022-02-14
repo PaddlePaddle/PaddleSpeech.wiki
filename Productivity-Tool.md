@@ -1,8 +1,9 @@
 # 生产效率工具
 
-## [Pip Stats](https://pypistats.org/)
+## Pip Stats
 
-* https://pypistats.org/search/paddlespeech
+* [PePy 推荐](https://pepy.tech/)
+* [官方地址](https://pypistats.org/)
 
 ## 代码统计与度量
 
