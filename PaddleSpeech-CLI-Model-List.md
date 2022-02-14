@@ -9,7 +9,7 @@
 
 ## TTS 
 | Task | Model| Dataset | Lang | Speaker |
-| ---  | :---: | --- | --- | --- | 
+| ---  | :---: | :---: | :---: | :---: | 
 | AM  | FastSpeech2| CSMSC | zh | single, female |
 | AM  | FastSpeech2| AISHELL3 | zh | multi-speaker |
 | AM  | FastSpeech2| LJSpeech | en | single, female |
