@@ -1,0 +1,1 @@
+# PaddleSpeech CLI Shell Pipe
