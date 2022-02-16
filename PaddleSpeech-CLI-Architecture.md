@@ -9,7 +9,7 @@
 PaddleSpeech 新增 CLI 一站式语音工具箱。  
 CLI 统一管理所有语音模型的单条推理，维护预训练模型下载，设计清晰、可维护、可扩展，满足上述需求。
 
-![](https://paddlespeech.bj.bcebos.com/cli/PaddleSpeechCLI.png)
+![](https://user-images.githubusercontent.com/22954146/154237026-56fa70a4-0f0f-41dd-abdf-83fe85721c4c.png)
 
 
 ## 语音模型组合案例
