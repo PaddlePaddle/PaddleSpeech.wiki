@@ -20,7 +20,7 @@ pip install paddlespeech
 ```
 
 ASR+Punc应用示例：
-```
+```python
 from paddlespeech.cli import ASRExecutor
 from paddlespeech.cli import TextExecutor
 
