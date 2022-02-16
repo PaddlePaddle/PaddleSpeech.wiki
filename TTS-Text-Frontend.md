@@ -207,3 +207,4 @@ No.2 When the Neutral-tone syllable is originally in the First, the Second or th
 * https://www.shenzhenware.com/articles/13355
 * https://zhuanlan.zhihu.com/p/70629035
 * https://github.com/PaddlePaddle/PaddleSpeech/issues/678
+* https://github.com/PaddlePaddle/PaddleSpeech/issues/632
