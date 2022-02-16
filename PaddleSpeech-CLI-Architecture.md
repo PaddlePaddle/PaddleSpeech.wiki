@@ -39,3 +39,20 @@ if __name__ == "__main__":
     print('ASR Result: \n{}'.format(text))
     print('ASR with Punc Result: \n{}'.format(result))
 ```
+
+## 能力统计
+通过如下命令，获取所有语音任务、各任务支持模型、语言等详细：
+
+```
+paddlespeech stats
+```
+
+输出样例，输出格式可以优化成 Markdown 方便文档话。
+```
+ASR:
+conformer-librispeech-en
+conformer-aishell-zh
+...
+Punc:
+erine_linear-iwslt-zh
+```
