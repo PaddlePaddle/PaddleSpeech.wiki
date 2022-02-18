@@ -223,3 +223,6 @@ spk_map:
 ...
 - spkn
 ```
+
+## Other
+* 目前ASR采用离线生产 Saved Model Config 文件，参看 [generate_infer_yaml.py](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/utils/generate_infer_yaml.py)
