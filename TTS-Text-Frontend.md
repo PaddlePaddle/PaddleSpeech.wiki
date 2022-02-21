@@ -1,7 +1,8 @@
 # TTS Text Frontend
 
 参考一般的流程，把文本前端分为4个阶段
-![tts_text_frontend](http://5b0988e595225.cdn.sohucs.com/images/20190812/1fb4a8f9515b42459fb9ea76a786ce79.png)
+<img src="http://5b0988e595225.cdn.sohucs.com/images/20190812/1fb4a8f9515b42459fb9ea76a786ce79.png" style="zoom:50%;" />
+
 1. 句子结构分析   
 我们给系统输入一个文本，系统要先判断这个文本是什么语言，只有知道是什么语言才知道接下来如何处理。然后把文本划分成一个一个的句子。这些句子再送给后面的模块处理。
 2. 文本正则化   
@@ -130,7 +131,15 @@ Verbalization 的部分是对于每一类提供单独的规则进行展开。其
 两种实现方式：基于模型的多音字消歧模块，另一种基于字典的方式。    
 目前主要通过扩增短语词典的方式来实现，这样我们可以通过扩增词典来修改 bad case.
 
-![f0edcb10b7a7a3c359c4ba666d71bc6c](https://user-images.githubusercontent.com/3038472/154212212-315b9233-3253-4eaf-9b29-8e386592b278.png)
+<img src="https://user-images.githubusercontent.com/3038472/154212212-315b9233-3253-4eaf-9b29-8e386592b278.png" style="zoom:50%;" />
+
+![image](https://user-images.githubusercontent.com/3038472/154904703-4c5f4cc2-06aa-45f4-b59f-ec90019ec5cd.png)
+
+其中 load_phrases_dict 的 PHRASES_DICT 影响到 mmseg 的分词，
+![image](https://user-images.githubusercontent.com/3038472/154904595-c26baaaf-7a96-4231-9518-c75bf5ff7041.png)
+
+和词到pinyin的转换。    
+![image](https://user-images.githubusercontent.com/3038472/154904466-810a1263-b8d5-4b95-ad92-d88412ef6975.png)
 
 
 #### **轻声**   
