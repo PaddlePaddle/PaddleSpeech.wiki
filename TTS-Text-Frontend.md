@@ -222,6 +222,9 @@ No.2 When the Neutral-tone syllable is originally in the First, the Second or th
 ### 变调
 4 种变调：一、不、三声、轻声。具体见[代码](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/paddlespeech/t2s/frontend/tone_sandhi.py#L340).
 
+### 多音字
+采用自定义多音字字典的方式，基于pypinyin库实现。
+
 ## Reference
 * https://www.shenzhenware.com/articles/13355
 * https://zhuanlan.zhihu.com/p/70629035
