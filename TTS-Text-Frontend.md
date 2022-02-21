@@ -205,6 +205,13 @@ No.2 When the Neutral-tone syllable is originally in the First, the Second or th
 
 目前我们有两个方案，但是大同小异，其中一套和汉语拼音更为相近，只需要做简单的处理，另一套则则是识别领域的方案。
 
+## 代码支持情况
+
+### NSW
+10 种 NSW，具体见[代码](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/paddlespeech/t2s/frontend/zh_normalization/README.md)
+
+### 变调
+4 种变调：一、不、三声、轻声。具体见[代码](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/paddlespeech/t2s/frontend/tone_sandhi.py#L340).
 
 ## Reference
 * https://www.shenzhenware.com/articles/13355
