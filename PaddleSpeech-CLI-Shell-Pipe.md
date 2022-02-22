@@ -5,6 +5,7 @@ CLI 调用时会打印很多过程信息，无法向如下的方式使用，易�
 
 ```
 paddlespeech asr --input ~/zh.wav | paddlespeech text --task punc
+我认为，跑步最重要的，就是给我带来了身体健康。
 ```
 
 ## 方案
