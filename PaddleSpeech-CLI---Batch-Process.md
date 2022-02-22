@@ -101,3 +101,8 @@ Verbose 输出:
 001 Apple 0.91
 002 Dog 0.83
 ```
+
+## 示例
+
+![befc43f37f4ba26645e747be802935a0](https://user-images.githubusercontent.com/3038472/155057009-3ba6793c-c870-42cd-b88f-3e66fe5f5ff6.jpg)
+
