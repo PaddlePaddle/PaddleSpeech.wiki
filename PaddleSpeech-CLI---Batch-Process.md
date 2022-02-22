@@ -11,7 +11,8 @@
 
 ## 方案
 
-1. 输入时通过参数 `--job` 指定 job 文件，加载模型后循环调用 Executor 获取识别结果.
+1. 输入时通过参数 `--input` 指定 job 文件，加载模型后循环调用 Executor 获取识别结果.    
+   `--input` 也支持 stdin, str 单条输入。
 2. 技术执行后将结果输出到stdout上。
 3. 当指定 `--job-dump-result` 时，同时保存结果到 job.done 文件中。默认False。  
 
