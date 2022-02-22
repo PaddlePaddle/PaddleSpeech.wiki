@@ -124,6 +124,3 @@ paddlespeech tts --input tts.job -d
 2 /PATH_TO_OUTPUT/output_2.wav
 ```
 指定`-d`参数运行时，结果会保存在`*.job.done`中。
-
-![befc43f37f4ba26645e747be802935a0](https://user-images.githubusercontent.com/3038472/155057009-3ba6793c-c870-42cd-b88f-3e66fe5f5ff6.jpg)
-
