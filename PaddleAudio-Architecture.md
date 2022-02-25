@@ -1,3 +1,12 @@
+# Goal
+1. compliance with kaldi and librosa     
+1. sox effect to process audio    
+1. backend with libsndfile, sox, kaldi    
+1. Fbank, MFCC, Pitch can be frozen in graph
+1. High Performance 
+1. more DSP tools
+
+
 # Layout of Source File
 
 ```
