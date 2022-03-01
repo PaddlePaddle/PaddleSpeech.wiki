@@ -80,8 +80,8 @@ key <error info>
 
 输出:
 ```
-我叫张辉 /path/to/save/001.wav
-一个很酷的人 /path/to/save/002.wav
+001 /path/to/save/001.wav
+002 /path/to/save/002.wav
 ```
 
 #### CLS
