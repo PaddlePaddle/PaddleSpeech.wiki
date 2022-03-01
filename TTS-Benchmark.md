@@ -9,19 +9,23 @@
 
 8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）
 
+WaveRNN 的 RTF 与参数 `target` 和 `overlap` 强相关，默认配置的 RTF 在 GPU 上是 55+, 在 CPU 上是 65+，完全无法用于实时合成，此处不做计算比较。
+
 GPU:
 ||am only|pwgan|mb_melgan|style_melgan|hifigan
 |:---:|:---:|:---:|:---:|:---:|:---:
-|speedyspeech	| 0.01239	| 0.03175	|0.01729	|0.02591	| 0.01978
-|fastspeech2	|0.01358	|0.03191	| 0.01831	|0.02795	| 0.0218
-|tacotron2	| 0.3249	|0.34935	| 0.3296	| 0.3408	| 0.33057
+|voc only       |       ——      |0.01776        |0.00347        |0.01271        |0.00599
+|speedyspeech	|0.01239	|0.03175	|0.01729	|0.02591	|0.01978
+|fastspeech2	|0.01358	|0.03191	|0.01831	|0.02795	|0.0218
+|tacotron2	|0.3249	        |0.34935	|0.3296	        |0.3408	        |0.33057
 
 CPU:
 ||am only|pwgan|mb_melgan|style_melgan|hifigan
 |:---:|:---:|:---:|:---:|:---:|:---:
+|voc only       |        ——     |  |            0.1958   |              |     
 |speedyspeech	| 0.02458	|2.3261	 |0.2282	 |2.9804	|1.6730
-|fastspeech2	|0.07090	|2.371	|0.2733	 |3.0314	  |1.7128
-|tacotron2	|0.67911	| 2.9934	|0.8752	|3.6405	|2.32058
+|fastspeech2	|0.07090	|2.371	 |0.2733	 |3.0314	|1.7128
+|tacotron2	|0.67911	|2.9934  |0.8752	 |3.6405	|2.32058
 
 
 综上:
@@ -36,7 +40,4 @@ CPU:
 7. 对于 speedyspeech 和 fastspeech2 , 声码器选择 MB_melgan 时， GPU 上主要的耗时是在声学模型，CPU 上的主要耗时是在声码器上, 对于 tacotron2, GPU 和 CPU 耗时都是主要在声学模型上，因为 tacotron2 本来就没有怎么利用 GPU 的并行功能
 7. Tacotron2 与 GAN Vocoder 组合的瓶颈是 Tacotron2 本身
 
-## AM
-
-## Vocoder
 
