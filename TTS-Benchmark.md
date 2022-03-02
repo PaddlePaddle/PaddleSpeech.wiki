@@ -2,9 +2,9 @@
 
 ## RTF 定义
 ```
-TTS RTF = 推理时长/合成的语音时长
-AM RTF  = 合成frames的时长 / (nframe * frame_shift)
-Voc RTF = 合成samples的时长 / 合成的语音时长
+TTS RTF = 输入音素并合成 samples 的时长 / 合成的语音时长
+AM RTF  = 输入音素合成 frames 的时长 / (nframe * frame_shift)
+Voc RTF = 输入 mel 并合成 samples 的时长 / 合成的语音时长
 ```
 
 ## 测试环境
@@ -16,6 +16,8 @@ Voc RTF = 合成samples的时长 / 合成的语音时长
 以下测试数据是 csmsc 最后 100 条文本为测试文本，不进行文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`），计算的 RTF 的平均值
 
 WaveRNN 的 RTF 与参数 `target` 和 `overlap` 强相关，默认配置的 RTF 在 GPU 上是 55+， 在 CPU 上是 65+，完全无法用于实时合成，此处不做计算比较。
+
+测试文件：[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl)
 
 GPU:
 ||am only|pwgan|mb_melgan|style_melgan|hifigan
