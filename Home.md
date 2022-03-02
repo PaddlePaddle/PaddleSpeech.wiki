@@ -36,7 +36,9 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 * [SpeechX Performance](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Performance)
 
 # Characteristic Feature
+## TTS
 * [TTS Text Frontend](https://github.com/PaddlePaddle/PaddleSpeech/wiki/TTS-Text-Frontend)
+* [TTS Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/TTS-Benchmark)
 
 # Others
 * [Productivity Tool](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Productivity-Tool)
