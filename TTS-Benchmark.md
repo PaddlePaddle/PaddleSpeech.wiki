@@ -1,13 +1,19 @@
 # TTS Benchmark
 
+## RTF 定义
+```
+TTS RTF = 推理时长/合成的语音时长
+AM RTF  = 合成frames的时长 / (nframe * frame_shift)
+Voc RTF = 合成samples的时长 / 合成的语音时长
+```
+
+## 测试环境
+
+`8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`
+
 ## RTF
-声学模型计算 RTF 的方式： ```合成 mel 所需时间/(mel 帧长 * hop_size)```
 
 以下测试数据是 csmsc 最后 100 条文本为测试文本，不进行文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`），计算的 RTF 的平均值
-
-测试环境：
-
-8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）
 
 WaveRNN 的 RTF 与参数 `target` 和 `overlap` 强相关，默认配置的 RTF 在 GPU 上是 55+， 在 CPU 上是 65+，完全无法用于实时合成，此处不做计算比较。
 
@@ -28,7 +34,7 @@ CPU:
 |tacotron2	|0.67911	|2.9934  |0.8752	 |3.6405	|2.32058
 
 
-综上:
+## 结论
 
 1. speedyspeech + GAN Vocoder 的速度略快于 fastspeech2 + GAN Vocoder ，但是还是差不多的（小数点后两位），差距不会大于换 Vocoder 的差距
 2. speedyspeech/fastspeech2 + mb_melgan  在 CPU 上的 RTF 能 <1，上述两个表格在 GPU 上的 RTF 都是可以 <1 的
