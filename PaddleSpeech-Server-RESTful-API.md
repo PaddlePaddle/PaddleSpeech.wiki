@@ -186,14 +186,14 @@
 
 ```
 {
-	"success": true,
+    "success": true,
     "code": 0,
-	"message": {"global": "success" },
-	"result": {
-	    "description": "cls server",
-	    "input": "base64 string of wavfile",
-		"output": "classification result"
-	}
+    "message": {"global": "success" },
+    "result": {
+        "description": "cls server",
+	"input": "base64 string of wavfile",
+	"output": "classification result"
+    }
 }
 ```
 
@@ -212,8 +212,8 @@
 - 请求示例
 ```
 {
-	"audio": "exSI6ICJlbiIsCgkgICAgInBvc2l0aW9uIjogImZhbHNlIgoJf...",
-	"topk ": 2
+    "audio": "exSI6ICJlbiIsCgkgICAgInBvc2l0aW9uIjogImZhbHNlIgoJf...",
+    "topk ": 2
 }
 ``` 
 
@@ -236,22 +236,21 @@ results 字段说明
 - 返回示例
 ```
 {
-	"success": true,
+    "success": true,
     "code": 200,
-	"message": {"description": "success" }
-	"result": {
-	    topk: 2,
-	    results: [
-		{
+    "message": {"description": "success" }
+    "result": {
+        topk: 2,
+	results: [
+	{
             "class_name":"Speech",
             "prob": 0.9027184844017029
         },
         {
             "class_name":"Narration, monologue",
             "prob": 0.17632535099983215
-        }
-       ]
-	}
+        }]
+    }
 }
 ```
 
