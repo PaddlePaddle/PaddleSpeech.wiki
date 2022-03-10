@@ -149,10 +149,11 @@
 |字段 | 必选 | 类型 | 说明 | 
 |---|---|---|---|
 |lang | 是 | string | 待合成文本语言（zh or en） |
-|sample_rate | 是 | int | 合成音频的采样率 |
 |spk_id| 是 | int | 发音人id |
 |speed | 是 | float | 合成音频的语速，值范围：[0，3] |
 |volume | 是 | float | 合成音频的音量，值范围：[0，3] |
+|sample_rate | 是 | int | 合成音频的采样率 |
+|duration| 是 | float| 合成音频的时长，单位为秒 |
 |save_path| 是 | string | 保存的合成音频路径 |
 |audio | 是 | string | 合成音频的base64 |
 
@@ -171,6 +172,7 @@
 	"speed": 1.0,
 	"volume": 1.0,
 	"sample_rate": 24000,
+        "duration": 3.6125,
 	"save_path": "./tts.wav",
 	"audio": "LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4..."
     }
