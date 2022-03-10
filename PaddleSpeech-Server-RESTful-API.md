@@ -179,7 +179,82 @@
 
 
 ## 4. CLS（声音分类）
-TODO
+### 4.1 获取CLS服务使用方式
+- url:`GET /paddlespeech/cls/help`
+
+-  返回固定 result 描述 
+
+```
+{
+	"success": true,
+    "code": 0,
+	"message": {"global": "success" },
+	"result": {
+	    "description": "cls server",
+	    "input": "base64 string of wavfile",
+		"output": "classification result"
+	}
+}
+```
+
+
+### 4.2 语音分类
+- url:`POST /paddlespeech/cls`
+- 请求body参数
+
+|字段 | 必选 | 类型 | 说明 | 
+|---|---|---|---|
+|audio | 是 | string | 将音频文件进行 base64编码后得到的 string |
+|topk | 否 | int | 返回top k 个分类结果，默认为1 |
+
+
+
+- 请求示例
+```
+{
+	"audio": "exSI6ICJlbiIsCgkgICAgInBvc2l0aW9uIjogImZhbHNlIgoJf...",
+	"topk ": 2
+}
+``` 
+
+
+-  返回result描述
+
+|字段 | 必选 | 类型 | 说明 | 
+|---|---|---|---|
+|topk | 是 | int | top k 的数量 |
+|results | 是 | List| 分类结果数组，从高到低排序 |
+
+results 字段说明
+|字段 | 必选 | 类型 | 说明 | 
+|---|---|---|---|
+|class_name| 是 | string | 类别 |
+|prob | 是 | float | 为该类别的概率 |
+
+
+
+- 返回示例
+```
+{
+	"success": true,
+    "code": 200,
+	"message": {"description": "success" }
+	"result": {
+	    topk: 2,
+	    results: [
+		{
+            "class_name":"Speech",
+            "prob": 0.9027184844017029
+        },
+        {
+            "class_name":"Narration, monologue",
+            "prob": 0.17632535099983215
+        }
+       ]
+	}
+}
+```
+
 ## 5. ST（语音翻译（英-中））
 TODO
 ## 6. Text（文本后处理）
