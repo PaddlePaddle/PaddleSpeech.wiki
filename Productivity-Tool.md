@@ -23,3 +23,20 @@ userdel username
 useradd -m -d /mnt/username username
 passwd username
 ``` 
+
+## Model OP List
+```
+import sys
+import os
+import paddle
+model = paddle.jit.load("conformer.jit")
+
+prog = model.program()
+ops = set()
+for block in prog.blocks:
+    for op in block.ops:
+        ops.add(op.type)
+
+for op in ops:
+    print(op)
+```
