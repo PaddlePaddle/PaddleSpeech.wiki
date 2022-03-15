@@ -29,7 +29,21 @@
 
 
 ## CLS
+| Task | Model| Dataset | Sample Rate|
+| ---  | --- | --- | --- |
+| CLS | panns_cnn6 | Audioset | 32k |
+| CLS | panns_cnn10 | Audioset | 32k |
+| CLS | panns_cnn14 | Audioset | 32k |
+
 
 ## ST
+| Task | Model| Dataset | 
+| ---  | --- | --- | 
+| en_to_zh | fat_st_ted | Ted-En-Zh |
+
 
 ## Text
+| Task | Model| Dataset |  Lang |
+| ---  | --- | --- | --- |
+| punc | ernie_linear_p7_wudao | IWSLT2012-Zh | zh |
+| punc | ernie_linear_p3_wudao| IWSLT2012-Zh | zh |
