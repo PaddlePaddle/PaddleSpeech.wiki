@@ -12,6 +12,12 @@ Voc RTF = 输入 mel 并合成 samples 的时长 / 合成的语音时长
 机器：  
 `8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`
 
+paddle 版本:
+v2.2.2
+
+python 版本:
+3.7.0
+
 测试文件：  
 测试数据是 csmsc 最后 100 条文本为测试文本，[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl)
 
