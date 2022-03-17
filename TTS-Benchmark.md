@@ -48,6 +48,26 @@ CPU:
 |fastspeech2	|0.07090	|2.371	 |0.2733	 |3.0314	|1.7128
 |tacotron2	|0.67911	|2.9934  |0.8752	 |3.6405	|2.32058
 
+### Paddle 2.3
+
+Paddle 2.3 优化了 Conv1D 的 unsqueeze 的方式，GPU加速约2x。后续测试中发现cpu也有提升，但不确定是否是这个优化策略提升的。
+
+GPU:
+||am only|pwgan|mb_melgan|style_melgan|hifigan
+|:---:|:---:|:---:|:---:|:---:|:---:
+|voc only       |       ——      |0.01508       |       |       |
+|speedyspeech	|    |  | 	| 	| 
+|fastspeech2	|    | 	| 	| 	| 
+|tacotron2	|    | 	| 	| 	| 
+
+CPU:
+||am only| pwgan | mb_melgan | style_melgan | hifigan
+| :---:  | :---: | :---: | :---: | :---: | :---:
+|voc only      |    -   |  1.60 |        |      |0.6  
+|speedyspeech	|    |  | 	| 	| 
+|fastspeech2	|    | 	| 	| 	| 
+|tacotron2	|    | 	| 	| 	| 
+
 
 ## 结论
 
