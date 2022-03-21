@@ -7,6 +7,11 @@
 ## 概括
 PaddleSpeech Serving是基于python + fastapi 的语音算法模型的C/S类型后端服务，旨在统一paddle speech下的各语音算子来对外提供后端服务。提供简单易懂的服务架构体系，实现高可用、高性能、高可靠的服务，方便使用者快速部署相关的算法能力引擎。
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/3038472/159232643-d451e507-2e92-4cd4-a497-25a2df25686b.png" alt="PaddleSpeech Server架构图"/>
+</p>
+
+
 ## 安全   
 开源项目安全狗并不适用，主要从HTTPS协议考虑。   
 
@@ -26,6 +31,7 @@ PaddleSpeech Serving是基于python + fastapi 的语音算法模型的C/S类型�
 
 
 ### 总体结构设计
+
 
 ![](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/arch/PaddleSpeech_Server_architecture_diagram.png)
 
