@@ -11,11 +11,11 @@ Voc RTF = 输入 mel 并合成 samples 的时长 / 合成的语音时长
 测试数据是 csmsc 最后 100 条文本为测试文本，[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl), 文本见附件。
 
 ## RTF
-python 版本: 3.7.0
-paddle 版本: v2.2.2
-机器：  `8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`
-模型：  纯离线推理。
-备注：  不包含文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`）
+python 版本: 3.7.0  
+paddle 版本: v2.2.2  
+机器：  `8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`  
+模型：  纯离线推理。  
+备注：  不包含文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`）  
 
 
 > WaveRNN 的 RTF 与参数 `target` 和 `overlap` 强相关，默认配置的 GPU RTF 是 55+， CPU RTF 是 65+ , RTF >>1 后续未统计。
