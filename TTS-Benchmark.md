@@ -16,7 +16,7 @@ python 版本:
 3.7.0
 
 测试文件：  
-测试数据是 csmsc 最后 100 条文本为测试文本，[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl)
+测试数据是 csmsc 最后 100 条文本为测试文本，[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl), 文本见附件。
 
 模型：  
 纯离线推理。
