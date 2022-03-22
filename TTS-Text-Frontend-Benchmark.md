@@ -19,7 +19,7 @@ N 表示参考序列中字符总数
 CER值的范围是[0, 无穷大)
 ```
 
-## 测试集
+## 测试数据
 
 ### [G2P](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/examples/other/g2p/README.md)  
 
@@ -29,8 +29,8 @@ CER值的范围是[0, 无穷大)
 
 使用我们收集的 [case](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/examples/other/tn/data/textnorm_test_cases.txt) 作为测试集。
 
-
-## G2P
-## TN
+## 测试结果
+### G2P
+### TN
 
 
