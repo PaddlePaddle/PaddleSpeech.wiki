@@ -44,5 +44,8 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 * [TTS Text Frontend](https://github.com/PaddlePaddle/PaddleSpeech/wiki/TTS-Text-Frontend)
 * [TTS Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/TTS-Benchmark)
 
+## Punctuation Restoration
+* [Punctation Restoration Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Punctation-Restoration-Benchmark)
+
 # Others
 * [Productivity Tool](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Productivity-Tool)
