@@ -9,7 +9,7 @@ FFR = 首包相应时长
 LFR = 尾包相应时长
 ```
 
-## 测试文件
+## 测试数据
 测试数据是 csmsc 最后 100 条文本为测试文本，[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl), 文本见附件。
 
 
