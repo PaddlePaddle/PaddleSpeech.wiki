@@ -5,36 +5,15 @@
 TTS RTF = 输入音素并合成 samples 的时长 / 合成的语音时长
 AM RTF  = 输入音素合成 frames 的时长 / (nframe * frame_shift)
 Voc RTF = 输入 mel 并合成 samples 的时长 / 合成的语音时长
+FFR = 首包相应时长
+LFR = 尾包相应时长
 ```
 
-测试文件：  
+## 测试文件
 测试数据是 csmsc 最后 100 条文本为测试文本，[metadata.jsonl](https://paddlespeech.bj.bcebos.com/docs/metadata.jsonl), 文本见附件。
 
-## RTF
-python 版本: 3.7.0  
-paddle 版本: v2.2.2  
-机器：  `8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`  
-模型：  纯离线推理。  
-备注：  不包含文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`）  
 
-
-> WaveRNN 的 RTF 与参数 `target` 和 `overlap` 强相关，默认配置的 GPU RTF 是 55+， CPU RTF 是 65+ , RTF >>1 后续未统计。
-
-GPU:
-||am only|pwgan|mb_melgan|style_melgan|hifigan
-|:---:|:---:|:---:|:---:|:---:|:---:
-|voc only       |       ——      |0.01776        |0.00347        |0.01271        |0.00599
-|speedyspeech	|0.01239	|0.03175	|0.01729	|0.02591	|0.01978
-|fastspeech2	|0.01358	|0.03191	|0.01831	|0.02795	|0.0218
-|tacotron2	|0.3249	        |0.34935	|0.3296	        |0.3408	        |0.33057
-
-CPU:
-||am only|pwgan|mb_melgan|style_melgan|hifigan
-|:---:|:---:|:---:|:---:|:---:|:---:
-|voc only       |        ——     |2.2521  |0.1958         |2.9131        |1.62216   
-|speedyspeech	|0.02458	|2.3261	 |0.2282	 |2.9804	|1.6730
-|fastspeech2	|0.07090	|2.371	 |0.2733	 |3.0314	|1.7128
-|tacotron2	|0.67911	|2.9934  |0.8752	 |3.6405	|2.32058
+## Non-Streaming TTS RTF
 
 ### Paddle 2.3
 
@@ -57,7 +36,32 @@ CPU:
 |tacotron2	|    | 	| 	| 	| 
 
 
-## 结论
+### Paddle 2.2
+python 版本: 3.7.0  
+paddle 版本: v2.2.2  
+机器：  `8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`  
+模型：  纯离线推理。  
+备注：  不包含文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`）  
+
+> WaveRNN 的 RTF 与参数 `target` 和 `overlap` 强相关，默认配置的 GPU RTF 是 55+， CPU RTF 是 65+ , RTF >>1 后续未统计。
+
+GPU:
+||am only|pwgan|mb_melgan|style_melgan|hifigan
+|:---:|:---:|:---:|:---:|:---:|:---:
+|voc only       |       ——      |0.01776        |0.00347        |0.01271        |0.00599
+|speedyspeech	|0.01239	|0.03175	|0.01729	|0.02591	|0.01978
+|fastspeech2	|0.01358	|0.03191	|0.01831	|0.02795	|0.0218
+|tacotron2	|0.3249	        |0.34935	|0.3296	        |0.3408	        |0.33057
+
+CPU:
+||am only|pwgan|mb_melgan|style_melgan|hifigan
+|:---:|:---:|:---:|:---:|:---:|:---:
+|voc only       |        ——     |2.2521  |0.1958         |2.9131        |1.62216   
+|speedyspeech	|0.02458	|2.3261	 |0.2282	 |2.9804	|1.6730
+|fastspeech2	|0.07090	|2.371	 |0.2733	 |3.0314	|1.7128
+|tacotron2	|0.67911	|2.9934  |0.8752	 |3.6405	|2.32058
+
+### 结论
 
 1. GPU 上所有模型 RTF < 1
 1. speedyspeech + GAN Vocoder 的速度略快于 fastspeech2 + GAN Vocoder ，但是还是差不多的（小数点后两位）
@@ -69,6 +73,10 @@ CPU:
 1. CPU RTF 相较于 GPU 慢：mb_melgan 15 倍，pwgan 75 倍，hifigan 88 倍，style_melgan 119 倍
 1. 从听感上来看，fastspeech2 + mb_melgan > speedyspeech + mb_melgan，CPU RTF 相差也不是太大，综合考虑速度和效果可以优先选择 fastspeech2 + mb_melgan
 1. 对于 speedyspeech 和 fastspeech2 ，声码器选择 mb_melgan 时， GPU 上主要的耗时是在声学模型，CPU 上的主要耗时是在声码器；对于 tacotron2，GPU 和 CPU 耗时都是主要在声学模型上，因为 tacotron2 本来就没有怎么利用 GPU 的并行功能
+
+
+## Streaming TTS RTF
+
 
 
 ## 附件
