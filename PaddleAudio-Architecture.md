@@ -1,10 +1,11 @@
 # Goal
-1. compliance with kaldi and librosa     
-1. sox effect to process audio    
-1. backend with libsndfile, sox, kaldi    
-1. Fbank, MFCC, Pitch can be frozen in graph
-1. High Performance 
-1. more DSP tools
+
+* Compliance with Kaldi and librosa     
+* Fbank, MFCC, Pitch can be frozen in graph
+* High Performance 
+* sox effect to process audio    
+* more DSP tools
+* Speech task metrics
 
 
 # Layout of Source File
@@ -16,7 +17,7 @@ paddleaudio
 ├── features    # librosa feature
 ├── functional  # base function of signal 
 ├── io          # audio io 
-├── metric      # speech task metric
+├── metric      # speech task metrics
 ├── sox_effects # sox effect
 └── utils       # misc
 
