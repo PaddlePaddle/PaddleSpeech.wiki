@@ -14,7 +14,7 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 
 ## PaddleAudio
 * [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Architecture)
-* [PaddleAudio API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Architecture)
+* [PaddleAudio API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Api)
 * [PaddleAudio Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Benchmark)
 
 ## PaddleSpeech
