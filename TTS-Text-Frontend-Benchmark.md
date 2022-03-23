@@ -30,7 +30,34 @@ CER值的范围是[0, 无穷大)
 使用我们收集的 [case](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/examples/other/tn/data/textnorm_test_cases.txt) 作为测试集。
 
 ## 测试结果
+
 ### G2P
+
+The `WER` is: 0.026014352515701198
+
+```text
+     ,--------------------------------------------------------------------.
+     |        | # Snt    # Wrd  | Corr    Sub    Del    Ins    Err  S.Err |
+     |--------+-----------------+-----------------------------------------|
+     | Sum/Avg|  9996   299181  | 97.3    2.7    0.0    0.0    2.7   52.2 |
+     `--------------------------------------------------------------------'
+```
+
+> 测试脚本[在此](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/examples/other/g2p/README.md)
+
+
 ### TN
+
+The `CER` is: 0.00730093543235227
+```text
+      ,-----------------------------------------------------------------.
+      |        | # Snt  # Wrd | Corr    Sub    Del    Ins    Err  S.Err |
+      |--------+--------------+-----------------------------------------|
+      | Sum/Avg|  125    2254 | 99.4    0.1    0.5    0.2    0.8    4.8 |
+      `-----------------------------------------------------------------'
+```
+
+> 测试脚本[在此](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/examples/other/tn/README.md)
+
 
 
