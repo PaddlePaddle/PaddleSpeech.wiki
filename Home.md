@@ -28,8 +28,13 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 
 ### Server
 * [PaddleSpeech Server Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Architecture)
+
+#### RESTful
 * [PaddleSpeech Server RESTful API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-RESTful-API)
 * [PaddleSpeech Server RESTful Performance](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Performance)
+
+#### WebSocket
+* [PaddleSpeech Server WebSocket API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-WebSocket-API)
 
 ## SpeechX - Unified High Performance Speech Deployment toolkit
 * [SpeechX Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Architecture)
