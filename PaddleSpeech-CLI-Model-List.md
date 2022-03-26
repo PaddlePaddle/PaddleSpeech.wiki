@@ -36,6 +36,12 @@
 | CLS | panns_cnn14 | Audioset | 32k |
 
 
+## Speaker Verification
+| Task | Model| Dataset | Sample Rate|
+| ---  | --- | --- | --- |
+|Speaker Verification | ECAPA-TDNN |VoxCeleb | 16k |
+
+
 ## ST
 | Task | Model| Dataset | 
 | ---  | --- | --- | 
