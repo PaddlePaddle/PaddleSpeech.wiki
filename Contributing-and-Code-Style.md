@@ -11,7 +11,7 @@
   C++ 采用 Kaldi 代码风格。  
   Python 采用 Google 代码风格，函数接口使用 type hint 提升可读性，必须有 docstring.  
   docstring 使用 Python Docstring Generator 插件，默认用 Google (default).   
-  代码格式化工具：`precommit run -a`   
+  代码格式化工具：`pre-commit run -a`   
   docstring 风格转换工具：[](https://github.com/dadadel/pyment/)    
 
 
