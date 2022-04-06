@@ -2,6 +2,8 @@
 - 用户C++部署需求强烈。如 [#1187](https://github.com/PaddlePaddle/PaddleSpeech/issues/1187)
 - ASR支持输出timeline信息。如 [#1257](https://github.com/PaddlePaddle/PaddleSpeech/issues/1257)
 
+![speechx arch](https://user-images.githubusercontent.com/3038472/161961646-6af5cb0e-f480-441b-90fb-bfb0a5ebc4a0.png)
+
 # Layout of Source File
 
 The layout structure is as follows：
