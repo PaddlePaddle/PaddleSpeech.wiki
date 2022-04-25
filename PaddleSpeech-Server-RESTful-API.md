@@ -201,6 +201,7 @@
 
 
 ### 4.2 语音分类
+
 - url:`POST /paddlespeech/cls`
 - 请求body参数
 
@@ -275,6 +276,44 @@ TODO
     }
 }
 ```
+
+### 6.2 文本后处理
+- url:`GET /paddlespeech/text`
+
+- 请求body参数
+
+|字段 | 必选 | 类型 | 说明 | 
+|---|---|---|---|
+|text | 是 | string | 需要进行处理的文本内容 |
+
+
+- 请求示例
+```
+{
+    "text": "我认为跑步最重要的就是给我带来了身体健康",
+}
+``` 
+
+
+-  返回result描述
+
+|字段 | 必选 | 类型 | 说明 | 
+|---|---|---|---|
+|punc_text | 是 | string | 经过处理之后的文本|
+
+
+- 返回示例
+```
+{
+    "success": true,
+    "code": 200,
+    "message": {"description": "success" }
+    "result": {
+        "punc_text": "我认为跑步最重要的就是给我带来了身体健康。"
+    }
+}
+```
+
 
 # 错误码
 
