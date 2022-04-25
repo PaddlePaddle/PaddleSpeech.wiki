@@ -5,8 +5,7 @@ WebSocket Sever for Streaming ASR and/or TTS
 ## 1. 流式语音识别接口
 
 ### 1.1 开始信号
-* client 信息
-通过开始信号传入流式识别音频信息，以及解码参数
+* client 通过开始信号传入流式识别音频信息，以及解码参数
 
 |字段 |必选|类型 |说明 |
 |-----|----|----|---|
@@ -20,7 +19,7 @@ WebSocket Sever for Streaming ASR and/or TTS
 "name": "test.wav",
 "signal": "start",
 "nbest": 1
-},
+}
 ```
 
 * server 信息
@@ -81,7 +80,3 @@ server 端信息接收到结束信息之后，将最后的结果返回出去。
 |name | 是 | string | 传入的音频名称|
 |signal | 是 | string | 流式识别中命令类型 |
 |result | 是 | string | 最后的识别结果|
-
-
-
-
