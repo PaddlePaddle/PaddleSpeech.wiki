@@ -259,7 +259,22 @@ results 字段说明
 ## 5. ST（语音翻译（英-中））
 TODO
 ## 6. Text（文本后处理）
-TODO
+
+### 6.1 获取Text服务使用方式
+- url:`GET /paddlespeech/text/help`
+
+-  返回固定 result 描述
+
+```
+{
+    "success": true,
+    "code": 0,
+    "message": {"global": "success" },
+    "result":{
+            "punc_text":"The punctuation text content"
+    }
+}
+```
 
 # 错误码
 
