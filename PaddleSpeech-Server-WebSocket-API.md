@@ -1,6 +1,4 @@
-# PaddleSpeech Server WebSocket API
-
-WebSocket Sever for Streaming ASR and/or TTS
+# PaddleSpeech Streaming Server WebSocket API
 
 ## 1. 流式语音识别接口
 
