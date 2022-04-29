@@ -92,6 +92,13 @@ client和server建立连接之后，client端向server端发送请求。
 |-----|----|----|---|
 |text| 是 | string | 待合成文本的base64 |
 
+* 请求示例
+```
+{
+"text": <base64>,
+}
+```
+
 * server 信息
 处理client端发送的请求，每产生一段音频，返回一段音频，直至返回结束。
 
@@ -99,6 +106,14 @@ client和server建立连接之后，client端向server端发送请求。
 |-----|----|----|---|
 |status| 是 | int | 返回数据包是否为最后一个包， 1表示非最后一个包，2表示最后一个包 |
 |audio | 是 | string | 返回音频的base64 |
+
+* 请求示例
+```
+{
+"status": 1,
+"audio": <base64>
+}
+```
 
 ### 2.3 结束
 server发送最后一个数据包给client之后，client端关闭连接
