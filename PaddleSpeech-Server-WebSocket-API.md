@@ -95,7 +95,7 @@ client和server建立连接之后，client端向server端发送请求。
 * 请求示例
 ```
 {
-"text": <base64>,
+    "text": <base64>,
 }
 ```
 
@@ -110,8 +110,8 @@ client和server建立连接之后，client端向server端发送请求。
 * 请求示例
 ```
 {
-"status": 1,
-"audio": <base64>
+    "status": 1,
+    "audio": <base64>
 }
 ```
 
