@@ -78,3 +78,28 @@ server 端信息接收到结束信息之后，将最后的结果返回出去。
 |name | 是 | string | 传入的音频名称|
 |signal | 是 | string | 流式识别中命令类型 |
 |result | 是 | string | 最后的识别结果|
+
+## 2. 流式语音合成接口
+### 2.1 创建连接
+api： ws://{server}:{port}/paddlespeech/tts/streaming
+
+### 2.2 数据传送
+client和server建立连接之后，client端向server端发送请求。
+* client 信息
+发送待合成文本的base64格式数据到服务端
+
+|字段 |必选|类型 |说明 |
+|-----|----|----|---|
+|text| 是 | string | 待合成文本的base64 |
+
+* server 信息
+处理client端发送的请求，每产生一段音频，返回一段音频，直至返回结束。
+
+|字段 |必选|类型 |说明 |
+|-----|----|----|---|
+|status| 是 | int | 返回数据包是否为最后一个包， 1表示非最后一个包，2表示最后一个包 |
+|audio | 是 | string | 返回音频的base64 |
+
+### 2.3 结束
+server发送最后一个数据包给client之后，client端关闭连接
+
