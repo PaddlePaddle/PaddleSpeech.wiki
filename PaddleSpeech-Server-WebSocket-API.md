@@ -166,9 +166,9 @@ client和server建立连接之后，client端向server端发送请求。
 请求示例：
 ```
 {
-"task": "tts",
-"signal": "end",
-"session": "UloVFXg3xjb2nIP6xH58Ms8G98vnA1thHL6snKOy"
+    "task": "tts",
+    "signal": "end",
+    "session": "UloVFXg3xjb2nIP6xH58Ms8G98vnA1thHL6snKOy"
 }
 ```
 
