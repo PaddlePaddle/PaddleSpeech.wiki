@@ -106,7 +106,7 @@ ONNXRuntime 版本：1.10.0
 - Intel(R) Core(TM) i5-8257U CPU @ 1.40GHz
   - cpu核数：4
   - 逻辑 cpu (线程)：8
-- 内存：
+- 内存：8G
 
 server 端和 client 端均在同一台机器开启。
 
