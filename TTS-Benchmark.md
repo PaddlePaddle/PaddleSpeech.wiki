@@ -90,11 +90,23 @@ Vocoder:
 
 ONNXRuntime 版本：1.10.0
 
-机器 1（服务器）：28 Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz； 内存：188G
+机器 1（服务器）：
+- CPU：28 Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 
+  - cpu 核数：2
+  - 逻辑 cpu(线程)：28
+- 内存：188G
 
-机器 2（Windows10 笔记本）：Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz；cpu核数：4； 逻辑cpu(线程):8；  内存：8G
+机器 2（Windows10 笔记本）：
+- CPU：Intel(R) Core(TM) i5-8250U CPU @ 1.60GHz
+  - cpu 核数：4
+  - 逻辑 cpu(线程)：8
+- 内存：8G
 
-机器 3（Mac 笔记本）： Intel(R) Core(TM) i5-8257U CPU @ 1.40GHz  cpu核数：4；逻辑cpu(线程):8；内存：
+机器 3（Mac 笔记本）：
+- Intel(R) Core(TM) i5-8257U CPU @ 1.40GHz
+  - cpu核数：4
+  - 逻辑 cpu (线程)：8
+- 内存：
 
 server 端和 client 端均在同一台机器开启。
 
