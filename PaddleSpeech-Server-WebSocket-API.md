@@ -84,9 +84,42 @@ server 端信息接收到结束信息之后，将最后的结果返回出去。
 |result | 是 | string | 最后的识别结果|
 
 ## 2. 流式语音合成接口
-### 2.1 创建连接
+### 2.0 创建连接
 ws api： ws://{server}:{port}/paddlespeech/tts/streaming
 http api: http://{server}:{port}/paddlespeech/tts/streaming
+
+### 2.1 开始请求
+* client 向 server 端发送开始信号，获取本次连接的标识
+
+|字段 |必选|类型 |说明 |
+|-----|----|----|---|
+|task| 是 | string | tts|
+|signal | 是 | string | 请求类型 |
+
+* 请求示例
+```
+{
+"task": "tts",
+"signal": "start",
+}
+```
+
+* server 信息
+server 端返回新连接的情况
+
+|字段 |必选|类型 |说明 |
+|-----|----|----|---|
+|status | 是 | int | TTS服务端状态|
+|signal | 是 | string | 状态描述 |
+|session | 是 | string | 本次连接的标识 |
+
+```
+{
+"status": "ok", 
+"signal": "server ready"，
+"session": "UloVFXg3xjb2nIP6xH58Ms8G98vnA1thHL6snKOy"
+}
+```
 
 ### 2.2 数据传送
 client和server建立连接之后，client端向server端发送请求。
@@ -112,7 +145,7 @@ client和server建立连接之后，client端向server端发送请求。
 |status| 是 | int | 返回数据包是否为最后一个包， 1表示非最后一个包，2表示最后一个包 |
 |audio | 是 | string | 返回音频的base64 |
 
-* 请求示例
+* 返回示例
 ```
 {
     "status": 1,
@@ -120,6 +153,41 @@ client和server建立连接之后，client端向server端发送请求。
 }
 ```
 
-### 2.3 结束
-server发送最后一个数据包给client之后，client端关闭连接
+### 2.3 结束请求
+收到最后一个数据包后，需要发送给服务端一个结束的命令，通知服务端销毁该链接的相关资源。
+* client 信息
+
+|字段 |必选|类型 |说明 |
+|-----|----|----|---|
+|task | 是 | string | 语音任务 |
+|signal | 是 | string | 请求类型 |
+|session| 是 | string| 需要结束的本次连接 |
+
+请求示例：
+```
+{
+"task": "tts",
+"signal": "end",
+"session": "UloVFXg3xjb2nIP6xH58Ms8G98vnA1thHL6snKOy"
+}
+```
+
+* server 信息
+
+server 端信息接收到结束信息之后，返回响应并结束连接。
+
+|字段 |必选|类型 |说明 |
+|-----|----|----|---|
+|status| 是 | int | TTS服务端状态 |
+|signal | 是 | string | 状态描述 |
+|session | 是 | string | 断开连接的标识|
+
+返回示例：
+```bash
+{
+    "status": 0, 
+    "signal": "connection will be closed",
+    "session": "UloVFXg3xjb2nIP6xH58Ms8G98vnA1thHL6snKOy"
+}
+```
 
