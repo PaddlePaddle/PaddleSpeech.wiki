@@ -86,7 +86,7 @@ server 端信息接收到结束信息之后，将最后的结果返回出去。
 ## 2. 流式语音合成接口
 ### 2.0 创建连接
 ws api： ws://{server}:{port}/paddlespeech/tts/streaming
-http api: http://{server}:{port}/paddlespeech/tts/streaming
+> http api: http://{server}:{port}/paddlespeech/tts/streaming
 
 ### 2.1 开始请求
 * client 向 server 端发送开始信号，获取本次连接的标识
