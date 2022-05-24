@@ -21,7 +21,7 @@
 ![](https://ai-studio-static-online.cdn.bcebos.com/60a3095293044f10b73039ab10c7950d139a6717580a44a3ba878c6e74de402b)  
 
 ## 结果
-* demo的结果：
+* demo的结果示例：
 ```
 0513 10:58:13.827821 41768 recognizer_test_main.cc:56] wav len (sample): 70208
 I0513 10:58:13.884493 41768 feature_cache.h:52] set finished
