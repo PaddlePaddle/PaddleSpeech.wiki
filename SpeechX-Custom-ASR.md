@@ -2,9 +2,13 @@
 # 定制化语音识别演示
 ## 介绍
 在一些场景中，识别系统需要高精度的识别一些稀有词，例如导航软件中地名识别。而通过定制化识别可以满足这一需求。  
+
 相关demo: https://github.com/PaddlePaddle/PaddleSpeech/tree/develop/demos/custom_streaming_asr
+
 相关脚本:https://github.com/PaddlePaddle/PaddleSpeech/tree/develop/speechx/examples/custom_asr
+
 脚本的代码是一个详细的教程，用户可以根据自己的需求进行定制。
+
 这个 demo 是打车报销单的场景识别，需要识别一些稀有的地名，可以通过如下操作实现。
 
 * G with slot: 打车到 "address_slot"。  
