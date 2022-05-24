@@ -20,7 +20,7 @@
 * 通过 replace 操作, G = fstreplace(G_with_slot, address_slot), 最终可以得到定制化的解码图。  
 ![](https://ai-studio-static-online.cdn.bcebos.com/60a3095293044f10b73039ab10c7950d139a6717580a44a3ba878c6e74de402b)  
 
-
+## 结果
 * demo的结果：
 ```
 0513 10:58:13.827821 41768 recognizer_test_main.cc:56] wav len (sample): 70208
@@ -28,6 +28,12 @@ I0513 10:58:13.884493 41768 feature_cache.h:52] set finished
 I0513 10:58:24.247171 41768 paddle_nnet.h:76] Tensor neml: 10240
 I0513 10:58:24.247249 41768 paddle_nnet.h:76] Tensor neml: 10240
 LOG ([5.5.544~2-f21d7]:main():decoder/recognizer_test_main.cc:90)  the result of case_10 is 五月十二日二十二点三十六分加班打车回家四十一元
+```
+* demo 脚本的cer：
+```
+Overall -> 1.23 % N=1134 C=1126 S=6 D=2 I=6
+Mandarin -> 1.24 % N=1132 C=1124 S=6 D=2 I=6
+English -> 0.00 % N=2 C=2 S=0 D=0 I=0
 ```
 
 
