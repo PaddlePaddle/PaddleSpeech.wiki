@@ -39,7 +39,7 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 ## SpeechX - Unified High Performance Speech Deployment toolkit
 * [SpeechX Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Architecture)
 * [SpeechX Performance](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Performance)
-* [SpeechX Custom ASR](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Speechx-custom-asr）
+* [SpeechX Custom ASR](https://github.com/PaddlePaddle/PaddleSpeech/wiki/SpeechX-Custom-ASR)
 
 # Characteristic Feature
 
