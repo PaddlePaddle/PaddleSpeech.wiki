@@ -25,7 +25,7 @@ Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decodi
 
 ## Streaming ASR
 机器硬件：GPU V100 32 G， CPU：Intel(R) Xeon(R) Gold 6271C CPU @ 2.60GHz  
-测试脚本：流式服务  
+测试脚本：Streaming Server  
 使用 1 GPU
 Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decoding_left_chunk | RTF |
 |:-------------:| :------------:| :-----: | :-----: | :-----: |:-----:|
