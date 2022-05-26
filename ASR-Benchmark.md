@@ -18,7 +18,9 @@ TODO:数据分布。
 
 Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decoding_left_chunk | RTF |
 |:-------------:| :------------:| :-----: | :-----: | :-----: |:-----:|
-| conformer_aishell |attention_rescoring|0.5|16 | -1|0.0665|
+| conformer_aishell |attention_rescoring|0.5|16 | -1|0.0623|
+| conformer_wenetspeech |attention_rescoring|0.5|16 | -1|0.0623|
+| deepspeech2offline_aishell |ctc_prefix_beam_search|-|1|-|0.1787|
 
 
 ## Streaming ASR
