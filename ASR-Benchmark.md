@@ -28,4 +28,4 @@ Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decodi
 测试脚本：流式服务  
 Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decoding_left_chunk | RTF |
 |:-------------:| :------------:| :-----: | :-----: | :-----: |:-----:|
-| conformer_aishell |attention_rescoring|0.5|16 | -1|0.250782|
+| conformer_online_multicn |attention_rescoring|0.5|16 | -1|0.250782|
