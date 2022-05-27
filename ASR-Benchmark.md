@@ -38,3 +38,10 @@ Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decodi
 | conformer_online_multicn |attention_rescoring|0.5|16 | -1|0.250782|
 |conformer_wenetspeech|attention_rescoring|0.5|16|-1|0.26339|
 |deepspeech2online_aishell|ctc_prefix_beam_search|-|1|-|0.351434|
+
+使用 CPU
+Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decoding_left_chunk | RTF |
+|:-------------:| :------------:| :-----: | :-----: | :-----: |:-----:|
+| conformer_online_multicn |attention_rescoring|0.5|16 | -1|1.55706|
+|conformer_wenetspeech|attention_rescoring|0.5|16|-1|0.895237|
+|deepspeech2online_aishell|ctc_prefix_beam_search|-|1|-|0.874739|
