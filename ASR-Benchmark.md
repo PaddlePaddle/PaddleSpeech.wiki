@@ -22,6 +22,12 @@ Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decodi
 | conformer_wenetspeech |attention_rescoring|0.5|16 | -1|0.0623|
 | deepspeech2offline_aishell |ctc_prefix_beam_search|-|1|-|0.1787|
 
+使用 CPU
+Acoustic Model | dedoding_method | ctc_weight | decoding_chunk_size | num_decoding_left_chunk | RTF |
+|:-------------:| :------------:| :-----: | :-----: | :-----: |:-----:|
+| conformer_aishell |attention_rescoring|0.5|16 | -1|0.3|
+| conformer_wenetspeech |attention_rescoring|0.5|16 | -1|0.51539|
+| deepspeech2offline_aishell |ctc_prefix_beam_search|-|1|-|0.3953|
 
 ## Streaming ASR
 机器硬件：GPU V100 32 G， CPU：Intel(R) Xeon(R) Gold 6271C CPU @ 2.60GHz  
