@@ -1,6 +1,6 @@
 ![PaddleSpeechLogo](https://github.com/PaddlePaddle/PaddleSpeech/blob/develop/docs/images/PaddleSpeech_logo.png)
 
-# FAQ
+# [FAQ](https://github.com/PaddlePaddle/PaddleSpeech/discussions/1989)
 
 Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/discussions) and [Issues](https://github.com/PaddlePaddle/PaddleSpeech/issues).
 
