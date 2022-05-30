@@ -12,13 +12,14 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 
 * [PaddleSpeech Directory Design](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Directory-design)
 
-## PaddleAudio
-* [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Architecture)
-* [PaddleAudio API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Api)
-* [PaddleAudio Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Benchmark)
 
 ## PaddleSpeech
 * [PaddleSpeech Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Architecture)
+
+### PaddleAudio
+* [PaddleAudio Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Architecture)
+* [PaddleAudio API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Api)
+* [PaddleAudio Benchmark](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleAudio-Benchmark)
 
 ### CLI
 * [PaddleSpeech CLI Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-CLI-Architecture)
