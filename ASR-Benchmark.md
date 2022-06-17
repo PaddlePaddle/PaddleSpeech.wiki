@@ -46,7 +46,7 @@ Acoustic Model | Model Size | enigne | dedoding_method | ctc_weight | decoding_c
 | conformer_online_multicn | - | python | attention_rescoring | 0.5 | 16 | -1| 1.55706 |
 | conformer_wenetspeech | - | python | attention_rescoring | 0.5 | 16| -1 | 0.895237 |
 | deepspeech2online_aishell | - |infernece | ctc_prefix_beam_search | - | 1 | - | 0.874739 |
-| deepspeech2online_wenetspeech | - | infernece | ctc_prefix_beam_search | - | 1 | - | 1.9108175171428279(utts=80) |
+| deepspeech2online_wenetspeech | 659MB | infernece | ctc_prefix_beam_search | - | 1 | - | 1.9108175171428279(utts=80) |
 | deepspeech2online_wenetspeech | 659MB | onnx | ctc_prefix_beam_search | - | 1 | - | 0.5617182449999291 (utts=80) |
 | deepspeech2online_wenetspeech | 166MB | onnx quant | ctc_prefix_beam_search | - | 1 | - | 0.44507715475808385 (utts=80) |
 
