@@ -53,3 +53,9 @@
 | ---  | --- | --- | --- |
 | punc | ernie_linear_p7_wudao | IWSLT2012-Zh | zh |
 | punc | ernie_linear_p3_wudao| IWSLT2012-Zh | zh |
+
+
+## KWS
+| Task | Model| Dataset |  Lang |
+| ---  | --- | --- | --- |
+| KWS | MDTC | HeySnips | en |
