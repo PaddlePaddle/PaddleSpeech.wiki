@@ -128,7 +128,7 @@ client和server建立连接之后，client端向server端发送请求。
 
 |字段 |必选|类型 |说明 |
 |-----|----|----|---|
-|text| 是 | string | 待合成文本的 |
+|text| 是 | string | 待合成文本内容 |
 
 
 * 请求示例
