@@ -45,7 +45,7 @@ Acoustic Model | enigne | dedoding_method | ctc_weight | decoding_chunk_size | n
 Acoustic Model | Model Size | enigne | dedoding_method | ctc_weight | decoding_chunk_size | num_decoding_left_chunk | RTF | CER |
 |:-------------:| :-----: | :-----: | :------------:| :-----: | :-----: | :-----: |:-----:| ---- |
 | conformer_online_multicn | - | python | attention_rescoring | 0.5 | 16 | -1| 1.55706 | - |
-| conformer_wenetspeech | - | python | attention_rescoring | 0.5 | 16| -1 | 0.895237 | - |
+| conformer_wenetspeech | - | python | attention_rescoring | 0.5 | 16| -1 | 0.8712686765174202(utts=40) | - |
 | conformer_wenetspeech（reduce attention cache） | - | python | attention_rescoring | 0.5 | 16| -1 | 0.7847489114800089(utts=40) | - |
 | deepspeech2online_aishell | - |infernece | ctc_prefix_beam_search | - | 1 | - | 0.874739 | - |
 | deepspeech2online_wenetspeech | 659MB | infernece | ctc_prefix_beam_search | - | 1 | - | 1.9108175171428279(utts=40) | - |
