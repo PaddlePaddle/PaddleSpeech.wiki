@@ -32,7 +32,7 @@ CTCDecoder 目前支持 linux 和 Mac 上进行安装
 2. 设置使用的python版本
 
 在 manylinux2010 的docker环境自带 swig 和各种类型的 python 版本。这里注意不要自己下载 conda 来安装环境来编译 pip 包，要用 docker 本身的环境来编包。 设置python。  
-注意！！！每个类型的python都需要设置一遍，然后编一个包：
+> 注意！！！每个类型的python都需要设置一遍，然后编一个包：
 ```
 export PATH="/opt/python/cp37-cp37m/bin/:$PATH"
 #export PATH="/opt/python/cp38-cp38/bin/:$PATH"
