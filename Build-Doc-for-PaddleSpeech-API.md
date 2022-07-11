@@ -20,7 +20,7 @@ sphinx-build source _html
 ```
 
 4. Preview
-Open `_html/index.html for page preview.
+Open `_html/index.html` for page preview.
 
 ## Reference
 * https://github.com/PaddlePaddle/PaddleSpeech/blob/r1.0/audio/docs/README.md
