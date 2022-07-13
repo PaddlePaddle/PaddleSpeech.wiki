@@ -120,12 +120,17 @@
 
 ### 3.2 合成语音
 - url:`POST /paddlespeech/tts`
+
 - 请求body参数
 
 |字段 | 必选 | 类型 | 说明 | 
 |---|---|---|---|
 |text | 是 | string | 待合成文本 |
 |spk_id| 否 | int | 发音人id，未使用到，默认：0 |
+|speed | 否 | float | 合成音频的语速，值范围：(0，3]，默认：1.0，windows 平台不支持变语速|
+|volume | 否 | float | 合成音频的音量，值范围：(0，3]，默认：1.0，值过大可能会存在截幅现象 |
+|sample_rate | 否 | int | 合成音频的采样率，只支持下采样，值选择 [0, 8000, 16000]，默认:0，表示与模型采样率一致 |
+|save_path| 否 | string | 通过此参数，可以在合成完成后在本地保存一个音频文件，默认值：None，表示不保存音频，保存音频格式支持wav和pcm|
 
 
 - 请求示例
@@ -133,8 +138,14 @@
 {
     "text": "你好，欢迎使用百度飞桨深度学习框架！",
     "spk_id": 0,
+    "speed": 1.0,
+    "volume": 1.0,
+    "sample_rate": 0,
+    "save_path": "./streaming_tts.wav"
 }
 ``` 
+
+
 
 -  返回result描述
 
@@ -307,16 +318,13 @@ TODO
 ```
 ## 7. 使用http的流式语音合成
 - url:`POST /paddlespeech/tts/streaming`
+
 - 请求body参数
 
 |字段 | 必选 | 类型 | 说明 | 
 |---|---|---|---|
 |text | 是 | string | 待合成文本 |
 |spk_id| 否 | int | 发音人id，未使用到，默认：0 |
-|speed | 否 | float | 合成音频的语速，值范围：(0，3]，默认：1.0，windows 平台不支持变语速|
-|volume | 否 | float | 合成音频的音量，值范围：(0，3]，默认：1.0，值过大可能会存在截幅现象 |
-|sample_rate | 否 | int | 合成音频的采样率，只支持下采样，值选择 [0, 8000, 16000]，默认:0，表示与模型采样率一致 |
-|save_path| 否 | string | 通过此参数，可以在合成完成后在本地保存一个音频文件，默认值：None，表示不保存音频，保存音频格式支持wav和pcm|
 
 
 - 请求示例
@@ -324,12 +332,7 @@ TODO
 {
     "text": "你好，欢迎使用百度飞桨深度学习框架！",
     "spk_id": 0,
-    "speed": 1.0,
-    "volume": 1.0,
-    "sample_rate": 0,
-    "save_path": "./streaming_tts.wav"
 }
-``` 
 
 -  返回result描述
 返回为音频经过 base64 编码的 string，如下：
