@@ -58,3 +58,4 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 * [Productivity Tool](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Productivity-Tool)
 * [Build API doc](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Build-Doc-for-PaddleSpeech-API)
 * [Build pip Package](https://github.com/PaddlePaddle/PaddleSpeech/wiki/Build-Pip-Package-and-Upload)
+* [Release models]
