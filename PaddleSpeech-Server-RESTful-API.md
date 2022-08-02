@@ -281,7 +281,7 @@ TODO
 ```
 
 ### 6.2 文本后处理
-- url:`GET /paddlespeech/text`
+- url:`POST /paddlespeech/text`
 
 - 请求body参数
 
