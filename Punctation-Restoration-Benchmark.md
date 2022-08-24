@@ -3,7 +3,7 @@
 ## 指标
 
 ```
-Overall F1-score:模型对3种标点（，。？）输出结果的平均值，
+Overall F1-score:模型对3种标点（，。？）输出结果的平均F1-score值
 Infer Time(s):模型处理10K条句子的纯计算时间的平均
 ```
 
