@@ -199,7 +199,7 @@
     "text": "你好，欢迎使用百度飞桨深度学习框架！",
     "spk_id": 0,
 }
-
+```
 
 - 返回result描述
 
@@ -210,6 +210,7 @@
 ```
 LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4...
 ```
+
 
 
 ## 4. CLS（声音分类）
