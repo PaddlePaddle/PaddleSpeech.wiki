@@ -205,9 +205,11 @@
 返回为音频经过 base64 编码的 string，如下：
 
 
+- 返回示例
 ```
 LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4...
 ```
+
 
 ## 4. CLS（声音分类）
 ### 4.1 获取CLS服务使用方式
