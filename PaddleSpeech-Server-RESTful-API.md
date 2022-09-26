@@ -141,7 +141,7 @@
     "speed": 1.0,
     "volume": 1.0,
     "sample_rate": 0,
-    "save_path": "./streaming_tts.wav"
+    "save_path": "./tts.wav"
 }
 ``` 
 
@@ -182,6 +182,29 @@
 }
 ```
 
+### 3.3 使用http协议的流式语音合成
+- url:`POST /paddlespeech/tts/streaming`
+
+- 请求body参数
+
+|字段 | 必选 | 类型 | 说明 | 
+|---|---|---|---|
+|text | 是 | string | 待合成文本 |
+|spk_id| 否 | int | 发音人id，目前是单发音人模型，因此该参数未生效，默认：0 |
+
+
+- 请求示例
+```
+{
+    "text": "你好，欢迎使用百度飞桨深度学习框架！",
+    "spk_id": 0,
+}
+
+-  返回result描述
+返回为音频经过 base64 编码的 string，如下：
+```bash
+LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4...
+```
 
 ## 4. CLS（声音分类）
 ### 4.1 获取CLS服务使用方式
@@ -316,30 +339,6 @@ TODO
     }
 }
 ```
-## 7. 使用http的流式语音合成
-- url:`POST /paddlespeech/tts/streaming`
-
-- 请求body参数
-
-|字段 | 必选 | 类型 | 说明 | 
-|---|---|---|---|
-|text | 是 | string | 待合成文本 |
-|spk_id| 否 | int | 发音人id，未使用到，默认：0 |
-
-
-- 请求示例
-```
-{
-    "text": "你好，欢迎使用百度飞桨深度学习框架！",
-    "spk_id": 0,
-}
-
--  返回result描述
-返回为音频经过 base64 编码的 string，如下：
-```bash
-LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4...
-```
-
 
 
 # 错误码
