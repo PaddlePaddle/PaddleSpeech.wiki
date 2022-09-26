@@ -100,7 +100,7 @@ ws api： ws://{server}:{port}/paddlespeech/tts/streaming
 ```
 {
     "task": "tts",
-    "signal": "start",
+    "signal": "start"
 }
 ```
 
@@ -115,7 +115,7 @@ server 端返回新连接的情况
 
 ```
 {
-    "status": "ok", 
+    "status": 0, 
     "signal": "server ready"，
     "session": "UloVFXg3xjb2nIP6xH58Ms8G98vnA1thHL6snKOy"
 }
