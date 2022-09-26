@@ -203,7 +203,7 @@
 
 - 返回result描述
 
-返回为音频经过 base64 编码的 string，如下：
+返回为音频经过 base64 编码的 string.
 
 
 - 返回示例
