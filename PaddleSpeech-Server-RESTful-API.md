@@ -201,11 +201,11 @@
 }
 
 
--  返回result描述
+- 返回result描述
 返回为音频经过 base64 编码的 string，如下：
 
 
-```bash
+```
 LTI1OTIuNjI1OTUwMzQsOTk2OS41NDk4...
 ```
 
