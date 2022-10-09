@@ -1,6 +1,8 @@
 
 在一些场景中，识别系统需要高精度的识别一些稀有词，例如导航软件中地名识别。而通过定制化识别可以满足这一需求。  
 
+<img src="https://user-images.githubusercontent.com/3038472/194735148-a32d435f-c243-4746-9c70-ef6d3dcbf5e0.png" width="60%" height="60%">
+
 相关demo: https://github.com/PaddlePaddle/PaddleSpeech/tree/develop/demos/custom_streaming_asr
 
 相关脚本:https://github.com/PaddlePaddle/PaddleSpeech/tree/develop/speechx/examples/custom_asr
@@ -17,6 +19,7 @@
 
 * 通过 replace 操作, G = fstreplace(G_with_slot, address_slot), 最终可以得到定制化的解码图。  
 ![](https://ai-studio-static-online.cdn.bcebos.com/60a3095293044f10b73039ab10c7950d139a6717580a44a3ba878c6e74de402b)  
+
 
 ## 结果
 * demo的结果示例：
