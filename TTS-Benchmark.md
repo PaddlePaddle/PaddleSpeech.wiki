@@ -39,7 +39,7 @@ CPU:
 ### Paddle 2.2
 python 版本: 3.7.0  
 paddle 版本: v2.2.2  
-机器：  `8x Tesla A100-80GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`  
+机器：  `8x Tesla V100-SXM2-32GB, 24 core Intel(R) Xeon(R) Gold 6148, 100Gbps RDMA network（GPU 是在单卡上执行）`  
 模型：  纯离线推理。  
 备注：  不包含文本前端（调用 `local/synthesize.sh` 使用 `dump/test/norm/metadata.jsonl`）  
 
