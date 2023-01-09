@@ -1,10 +1,20 @@
 # PaddleSpeech CLI Model List
 
 ## ASR 
-| Task | Model| Dataset | Lang |
-| ---  | --- | --- | --- |
-| ASR  | DeepSpeech 2| Aishel | zh |
-| ASR  | DeepSpeech 2| Librispeech | en |
+| Model | Code-Switch | Language | Sample Rate
+| :--- | :---: | :---: | :---: |
+| conformer_wenetspeech | False | zh | 16k
+| conformer_online_wenetspeech | False | zh | 16k
+| conformer_u2pp_online_wenetspeech | False | zh | 16k
+| conformer_online_multicn | False | zh | 16k
+| conformer_aishell | False | zh | 16k
+| conformer_online_aishell | False | zh | 16k
+| transformer_librispeech | False | en | 16k
+| deepspeech2online_wenetspeech | False | zh | 16k
+| deepspeech2offline_aishell | False | zh| 16k
+| deepspeech2online_aishell | False | zh | 16k
+| deepspeech2offline_librispeech | False | en | 16k
+| conformer_talcs | True | zh_en | 16k
 
 
 ## TTS 
@@ -59,3 +69,26 @@
 | Task | Model| Dataset |  Lang |
 | ---  | --- | --- | --- |
 | KWS | MDTC | HeySnips | en |
+
+
+## SSL
+| Model| Language | Sample Rate |
+| --- | --- | --- |
+| wav2vec2 | en | 16k |
+| wav2vec2ASR_librispeech | en | 16k |
+| wav2vec2 | zh | 16k |
+| wav2vec2ASR_aishell1 | zh | 16k |
+
+
+## Whisper
+| Model | Size | Multilingual | Language | Sample Rate |
+| ---  | --- | --- | --- | --- |
+| whisper | large | multilingual | - | 16k |
+| whisper | base | - | en | 16k |
+| whisper | base | multilingual | - | 16k |
+| whisper | medium | - | en | 16k |
+| whisper | medium | multilingual | - | 16k |
+| whisper | small | - | en | 16k |
+| whisper | small | multilingual | - | 16k |
+| whisper | tiny | - | en | 16k |
+| whisper | tiny | multilingual | - | 16k |
