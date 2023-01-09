@@ -92,7 +92,7 @@ cd dist
 twine upload paddlespeech_feat-x.x.x-py3-none-any.whl (x.x.x 代表版本号)
 ```
 
-## paddleaudio编包
+## PaddleAudio编包
 
 安装方式： pip install paddleaudio
 
