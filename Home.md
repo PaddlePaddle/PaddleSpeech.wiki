@@ -29,6 +29,7 @@ Please Search in [Discussions](https://github.com/PaddlePaddle/PaddleSpeech/disc
 
 ### Server
 * [PaddleSpeech Server Architecture](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Architecture)
+* [PaddleSpeech Server Model List](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-Model-List)
 
 #### RESTful
 * [PaddleSpeech Server RESTful API](https://github.com/PaddlePaddle/PaddleSpeech/wiki/PaddleSpeech-Server-RESTful-API)
