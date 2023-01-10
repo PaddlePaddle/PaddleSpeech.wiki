@@ -1,7 +1,7 @@
 # PaddleSpeech Streaming Server WebSocket API
 
 ## 1. 流式语音识别接口
-
+ 
 ### 1.0 创建连接
 ws api： ws://{server}:{port}/paddlespeech/asr/streaming
 > http api: http://{server}:{port}/paddlespeech/asr/streaming
