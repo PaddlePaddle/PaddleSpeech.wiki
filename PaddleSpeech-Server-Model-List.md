@@ -32,6 +32,9 @@
 | AM  | FastSpeech2| AISHELL3 | zh | multi-speaker |
 | AM  | FastSpeech2| LJSpeech | en | single, female |
 | AM  | FastSpeech2| VCTK | en | multi-speaker |
+| AM  | FastSpeech2-cnndecoder| CSMSC | zh | single, female |
+| AM  | FastSpeech2-mix | - | mix | - |
+| AM  | FastSpeech2-male | - | zh | - |
 | AM  | SpeedySpeech| CSMSC | zh | single, female |
 | AM  | Tacotron2| CSMSC | zh | single, female |
 | AM  | Tacotron2| LJSpeech | en | single, female |
@@ -39,9 +42,13 @@
 | VOC  | Parallel WaveGAN| AISHELL3 | zh | multi-speaker |
 | VOC  | Parallel WaveGAN| LJSpeech | en | single, female |
 | VOC  | Parallel WaveGAN| VCTK | en | multi-speaker |
+| VOC  | Parallel WaveGAN-male| - | zh | - |
 | VOC  | Multi Band MelGAN| CSMSC | zh | single, female |
 | VOC  | Style MelGAN| CSMSC | zh | single, female |
 | VOC  | HiFiGAN| CSMSC | zh | single, female |
+| VOC  | HiFiGAN| LJSpeech | en | single, female |
+| VOC  | HiFiGAN| AISHELL3 | zh | multi-speaker |
+| VOC  | HiFiGAN| VCTK | en | multi-speaker |
 | VOC  | WaveRNN| CSMSC | zh | single, female |
 
 
@@ -59,6 +66,9 @@
 | VOC  | Parallel WaveGAN| VCTK | en | multi-speaker |
 | VOC  | Multi Band MelGAN| CSMSC | zh | single, female |
 | VOC  | HiFiGAN| CSMSC | zh | single, female |
+| VOC  | HiFiGAN| LJSpeech | en | single, female |
+| VOC  | HiFiGAN| AISHELL3 | zh | multi-speaker |
+| VOC  | HiFiGAN| VCTK | en | multi-speaker |
 
 
 ## CLS
