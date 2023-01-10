@@ -87,8 +87,7 @@
 | punc | ernie_linear_p3_wudao_fast| IWSLT2012-Zh | zh |
 
 
-## Vector
-| Model| Sample Rate |
-| --- | --- |
-| ecapatdnn_voxceleb12 | 16k |
-
+## Speaker Verification
+| Task | Model| Dataset | Sample Rate|
+| ---  | --- | --- | --- |
+|Speaker Verification | ECAPA-TDNN |VoxCeleb | 16k |
