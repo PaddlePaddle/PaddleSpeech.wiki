@@ -8,7 +8,7 @@
 cd PaddleSpeech
 ```
 
-2. 对 PaddleSpeech 进行打包
+2. 对 PaddleSpeech 进行打包（python 版本大于 3.8）
 
 ```
 python setup.py bdist_wheel
